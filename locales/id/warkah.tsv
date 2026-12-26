@@ -1,4 +1,4 @@
-# Bahasa Indonesia (id) interface catalog for WordCraft.
+# Bahasa Indonesia (id) interface catalog for Warkah.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -14,7 +14,7 @@
 	(no suggestions)	(tanpa saran)
 	1.5 Line Spacing	Spasi Baris 1,5
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Editor kata gratis dan bersumber terbuka yang ditulis dari awal dalam bahasa Rust.\nBagian dari Crafting Apps dari tim ArtCraft.
-	About WordCraft	Tentang WordCraft
+	About Warkah	Tentang Warkah
 	Accept	Terima
 	Accept All Changes	Terima Semua Perubahan
 	Accept This Change	Terima Perubahan Ini
@@ -186,7 +186,7 @@
 	Enter page number:	Masukkan nomor halaman:
 	Envelopes	Amplop
 	Even Page	Halaman Genap
-	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Setiap perintah tersedia untuk skrip dan agen AI: jalankan `wordcraft-cli mcp` untuk server MCP, atau jalankan aplikasi dengan `--control <port>` untuk kanal kendali JSON.
+	Every command is available to scripts and AI agents: run `warkah-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Setiap perintah tersedia untuk skrip dan agen AI: jalankan `warkah-cli mcp` untuk server MCP, atau jalankan aplikasi dengan `--control <port>` untuk kanal kendali JSON.
 	Export Page as PNG	Ekspor Halaman sebagai PNG
 	Export a copy to share (PDF, Word document)	Ekspor salinan untuk dibagikan (PDF, dokumen Word)
 	Extend Selection	Perluas Seleksi
@@ -284,7 +284,7 @@
 	Keep with next	Pertahankan dengan berikutnya
 	Keeps the fonts and formatting of the copied text.	Mempertahankan font dan format teks yang disalin.
 	{language} (no dictionary)	{language} (tanpa kamus)
-	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Tidak ada kamus ejaan untuk {language} yang terpasang, jadi teks tidak diperiksa. WordCraft mencari kamus Hunspell {name} di folder WORDCRAFT_DICTIONARIES dan di lokasi sistem yang biasa.
+	No spelling dictionary for {language} is installed, so it isn't checked. Warkah looks for the Hunspell dictionary {name} in the WARKAH_DICTIONARIES folder and in the usual system locations.	Tidak ada kamus ejaan untuk {language} yang terpasang, jadi teks tidak diperiksa. Warkah mencari kamus Hunspell {name} di folder WARKAH_DICTIONARIES dan di lokasi sistem yang biasa.
 	Last Column	Kolom Terakhir
 	Layout Summary	Ringkasan Tata Letak
 	Left Border	Batas Kiri
@@ -630,7 +630,7 @@
 	Word Right	Kata ke Kanan
 	Word document (*.docx)	Dokumen Word (*.docx)
 	WordArt	WordArt
-	WordCraft	WordCraft
+	Warkah	Warkah
 	Words	Kata
 	Words only	Kata saja
 	Wrap Text	Bungkus Teks
@@ -684,7 +684,7 @@
 	Finished	Selesai
 	Stopped	Dihentikan
 	Normal speed	Kecepatan normal
-	AutoSave documents you have saved in WordCraft	Simpan otomatis dokumen yang telah Anda simpan di WordCraft
+	AutoSave documents you have saved in Warkah	Simpan otomatis dokumen yang telah Anda simpan di Warkah
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Simpan Otomatis gagal: {error}. Simpan dokumen untuk mengaktifkan kembali Simpan Otomatis.
 	Couldn't download {name}: {error}	Tidak dapat mengunduh {name}: {error}
 	Do you want to save changes to {name}?	Apakah Anda ingin menyimpan perubahan pada {name}?
@@ -882,7 +882,7 @@
 	Glow Colors	Warna Cahaya
 	Hide from style lists	Sembunyikan dari daftar gaya
 	Indents and Spacing	Indentasi dan Spasi
-	Keep the password somewhere safe: without it nobody, WordCraft included, can open the document. Leave both boxes empty to remove the password.	Simpan kata sandi di tempat yang aman: tanpanya, siapa pun termasuk WordCraft tidak dapat membuka dokumen. Biarkan kedua kotak kosong untuk menghapus kata sandi.
+	Keep the password somewhere safe: without it nobody, Warkah included, can open the document. Leave both boxes empty to remove the password.	Simpan kata sandi di tempat yang aman: tanpanya, siapa pun termasuk Warkah tidak dapat membuka dokumen. Biarkan kedua kotak kosong untuk menghapus kata sandi.
 	Line breaking	Pemenggalan baris
 	Linked style (paragraph and character)	Gaya tertaut (paragraf dan karakter)
 	Manage Styles	Kelola Gaya
@@ -1433,7 +1433,7 @@
 	Beginning of Word	Awal Kata
 	Blue:	Biru:
 	Border lines	Garis batas
-	Browse in WordCraft…	Jelajahi di WordCraft…
+	Browse in Warkah…	Jelajahi di Warkah…
 	Building Block Gallery Content Control	Kontrol Konten Galeri Blok Bangunan
 	Can't be deleted	Tidak dapat dihapus
 	Capitalize first letter of sentences	Besarkan huruf pertama kalimat
@@ -1593,7 +1593,7 @@
 	Only comments can be added, except in regions marked editable.	Hanya komentar yang dapat ditambahkan, kecuali di wilayah yang ditandai dapat diedit.
 	Only form fields can be filled in.	Hanya medan formulir yang dapat diisi.
 	Only the allowed styles can be applied.	Hanya gaya yang diizinkan yang dapat diterapkan.
-	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	Buka berkas dengan penjelajah milik WordCraft saat dialog berkas sistem tidak muncul.
+	Open a file with Warkah's own browser when the system file dialog doesn't appear.	Buka berkas dengan penjelajah milik Warkah saat dialog berkas sistem tidak muncul.
 	Ordinals (1st) as superscript	Bilangan bertingkat (1st) sebagai superskrip
 	Organizer	Pengelola
 	Organizer…	Pengelola…
@@ -1717,7 +1717,7 @@
 	The document is read only, except for regions marked editable.	Dokumen ini hanya baca, kecuali wilayah yang ditandai dapat diedit.
 	The password is optional; without it anyone can stop the protection.	Kata sandi bersifat opsional; tanpanya siapa pun dapat menghentikan perlindungan.
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	Pencetak, pencetakan dua sisi, dan halaman per lembar dipilih dalam dialog tersebut.
-	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Dialog berkas sistem tidak tersedia, jadi WordCraft menampilkan miliknya sendiri. Untuk mendapatkan dialog sistem, pasang portal pemilih berkas (seperti xdg-desktop-portal-gtk) atau zenity.
+	The system file dialog isn't available, so Warkah shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Dialog berkas sistem tidak tersedia, jadi Warkah menampilkan miliknya sendiri. Untuk mendapatkan dialog sistem, pasang portal pemilih berkas (seperti xdg-desktop-portal-gtk) atau zenity.
 	These marks show even when Show/Hide ¶ is off.	Tanda ini tetap tampil meskipun Tampilkan/Sembunyikan ¶ nonaktif.
 	This document	Dokumen ini
 	This folder can't be read: {error}	Folder ini tidak dapat dibaca: {error}
@@ -1758,15 +1758,15 @@
 	Undo 1 Action	Batalkan 1 Tindakan
 	Undo {n} Actions	Batalkan {n} Tindakan
 	Start-up	Saat Mulai
-	Show the Start screen when WordCraft starts	Tampilkan layar Mulai saat WordCraft dijalankan
-	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Aktif: WordCraft terbuka di Berkas › Beranda, dengan dokumen kosong, templat, dan dokumen terbaru Anda. Nonaktif: WordCraft membuka dokumen kosong.
-	Couldn't make WordCraft the default: {error}	Tidak dapat menjadikan WordCraft sebagai bawaan: {error}
-	In Default apps, choose WordCraft for the document types you want it to open.	Di Aplikasi bawaan, pilih WordCraft untuk jenis dokumen yang ingin dibukanya.
-	Make WordCraft the default for Word documents…	Jadikan WordCraft bawaan untuk dokumen Word…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	Mulai sekarang membuka berkas .docx, .doc, .rtf, .odt, dan templat Word dengan WordCraft.
-	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	Membuka Pengaturan › Aplikasi bawaan, tempat Anda memilih WordCraft untuk .docx dan jenis dokumen lain.
-	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Untuk membuka dokumen Word dengan WordCraft secara bawaan: pilih salah satu di Finder, pilih Berkas › Dapatkan Info, pilih WordCraft di bawah "Buka dengan", lalu klik "Ubah Semua".
-	WordCraft is now the default app for Word documents.	WordCraft kini menjadi aplikasi bawaan untuk dokumen Word.
+	Show the Start screen when Warkah starts	Tampilkan layar Mulai saat Warkah dijalankan
+	On: Warkah opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Aktif: Warkah terbuka di Berkas › Beranda, dengan dokumen kosong, templat, dan dokumen terbaru Anda. Nonaktif: Warkah membuka dokumen kosong.
+	Couldn't make Warkah the default: {error}	Tidak dapat menjadikan Warkah sebagai bawaan: {error}
+	In Default apps, choose Warkah for the document types you want it to open.	Di Aplikasi bawaan, pilih Warkah untuk jenis dokumen yang ingin dibukanya.
+	Make Warkah the default for Word documents…	Jadikan Warkah bawaan untuk dokumen Word…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with Warkah from now on.	Mulai sekarang membuka berkas .docx, .doc, .rtf, .odt, dan templat Word dengan Warkah.
+	Opens Settings › Default apps, where you choose Warkah for .docx and the other document types.	Membuka Pengaturan › Aplikasi bawaan, tempat Anda memilih Warkah untuk .docx dan jenis dokumen lain.
+	To open Word documents with Warkah by default: select one in Finder, choose File › Get Info, pick Warkah under Open with, then click Change All.	Untuk membuka dokumen Word dengan Warkah secara bawaan: pilih salah satu di Finder, pilih Berkas › Dapatkan Info, pilih Warkah di bawah "Buka dengan", lalu klik "Ubah Semua".
+	Warkah is now the default app for Word documents.	Warkah kini menjadi aplikasi bawaan untuk dokumen Word.
 	Numerals:	Angka:
 	Numerals	Angka
 	Context	Kontekstual
@@ -2194,7 +2194,7 @@ preview	Title	Judul
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
 	{width} × {height} mm	{width} × {height} mm
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
-	Researcher needs an online service; WordCraft keeps your documents offline.	Peneliti memerlukan layanan daring; WordCraft menyimpan dokumen Anda secara luring.
+	Researcher needs an online service; Warkah keeps your documents offline.	Peneliti memerlukan layanan daring; Warkah menyimpan dokumen Anda secara luring.
 	These settings will be used for new documents.	Pengaturan ini akan digunakan untuk dokumen baru.
 	can't split at the first row	tidak dapat memisahkan pada baris pertama
 	select two or more cells to merge	pilih dua sel atau lebih untuk digabungkan
@@ -2384,7 +2384,7 @@ template	Letter	Surat
 	Grammar built in	Tata bahasa bawaan
 	Install spelling ({size})	Pasang ejaan ({size})
 	Its dictionary couldn't be read: {reason}	Kamusnya tidak dapat dibaca: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	Pengunduhan nonaktif. Mengeklik “Tambah bahasa…” atau “Pasang” mengaktifkannya: WordCraft lalu mengunduh paket bahasa dan font dari GitHub.
+	Downloading is off. Clicking Add a language… or Install turns it on: Warkah then downloads language packs and fonts from GitHub.	Pengunduhan nonaktif. Mengeklik “Tambah bahasa…” atau “Pasang” mengaktifkannya: Warkah lalu mengunduh paket bahasa dan font dari GitHub.
 	Search:	Cari:
 	Dutch, Nederlands or nl	Belanda, Nederlands atau nl
 	No languages to show yet.	Belum ada bahasa untuk ditampilkan.
