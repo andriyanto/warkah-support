@@ -1,4 +1,4 @@
-# Polski (pl) interface catalog for WordCraft.
+# Polski (pl) interface catalog for Warkah.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -56,7 +56,7 @@
 	a, b, c, …	a, b, c, …
 	AaBbCcDd	AaBbCcDd
 	AaBbYyZz	AaBbYyZz ĄąŁłŻż
-	About WordCraft	O programie WordCraft
+	About Warkah	O programie Warkah
 	Above Chart	Nad wykresem
 	Above the item	Nad elementem
 	Above/below	Powyżej/poniżej
@@ -118,7 +118,7 @@
 	Advanced Properties…	Właściwości zaawansowane…
 	After:	Po:
 	Agents	Agenci
-	Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not.	Agenci połączeni z WordCraftem mogą wyświetlać ci wiadomości przez asystenta. Gdy je wyciszysz, dowiedzą się, że ich nie chcesz.
+	Agents connected to Warkah can show you messages through the Assistant. Muted, they're told you'd rather not.	Agenci połączeni z Warkahem mogą wyświetlać ci wiadomości przez asystenta. Gdy je wyciszysz, dowiedzą się, że ich nie chcesz.
 	Ah, Latin. The language of deadlines.	Ach, łacina. Martwy język, zupełnie jak wczorajszy termin.
 	Ah, the editing phase. My favourite. Very decisive.	Ach, faza redakcji. Moja ulubiona. Bardzo stanowcza.
 	Align Bottom Center	Wyrównaj do dołu i do środka
@@ -225,7 +225,7 @@ numerals	Arabic	Arabskie
 	Automatically Update Document Styles	Automatycznie aktualizuj style dokumentu
 	Automatically update document styles	Automatycznie aktualizuj style dokumentu
 	AutoSave	Autozapis
-	AutoSave documents you have saved in WordCraft	Zapisuj automatycznie dokumenty zapisane już w programie WordCraft
+	AutoSave documents you have saved in Warkah	Zapisuj automatycznie dokumenty zapisane już w programie Warkah
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Autozapis nie powiódł się: {error}. Zapisz dokument, aby ponownie włączyć autozapis.
 	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	Autozapis nie działa w przeglądarce, ponieważ nie może zapisywać Twoich plików. Polecenie Zapisz pobiera kopię.
 	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.	Autozapis obsługuje tylko pliki .docx, .odt i .rtf; plik {name} nie zachowa całego formatowania. Zapisz jako .docx, aby włączyć Autozapis.
@@ -303,7 +303,7 @@ numerals	Arabic	Arabskie
 	Bright Green	Jasnozielony
 	Brighter +20%	Jaśniej +20%
 	Brightness, contrast and sharpness	Jasność, kontrast i ostrość
-	Browse in WordCraft…	Przeglądaj w programie WordCraft…
+	Browse in Warkah…	Przeglądaj w programie Warkah…
 	Building Block Gallery Content Control	Formant zawartości galerii bloków konstrukcyjnych
 	Built-In	Wbudowane
 	Built-in style	Styl wbudowany
@@ -520,7 +520,7 @@ numerals	Context	Kontekstowe
 	Cosine Function	Funkcja cosinus
 	Cotangent Function	Funkcja cotangens
 	Couldn't download {name}: {error}	Nie udało się pobrać pliku {name}: {error}
-	Couldn't make WordCraft the default: {error}	Nie udało się ustawić WordCraft jako domyślnego: {error}
+	Couldn't make Warkah the default: {error}	Nie udało się ustawić Warkah jako domyślnego: {error}
 	Couldn't open {path}: {error}	Nie udało się otworzyć {path}: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	Nie udało się zapisać pliku {name}, więc pozostaje on otwarty i nic nie zostało utracone: {error}
 	Count by:	Co ile:
@@ -816,7 +816,7 @@ numerals	Context	Kontekstowe
 	Even Banded Rows	Parzyste wiersze naprzemienne
 	Even Page	Strona parzysta
 	Every change is recorded as a tracked change.	Każda zmiana jest zapisywana jako śledzona zmiana.
-	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Każde polecenie jest dostępne dla skryptów i agentów AI: uruchom `wordcraft-cli mcp`, aby włączyć serwer MCP, albo uruchom aplikację z opcją `--control <port>`, aby korzystać z kanału sterowania JSON.
+	Every command is available to scripts and AI agents: run `warkah-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Każde polecenie jest dostępne dla skryptów i agentów AI: uruchom `warkah-cli mcp`, aby włączyć serwer MCP, albo uruchom aplikację z opcją `--control <port>`, aby korzystać z kanału sterowania JSON.
 	Every field needs a name.	Każde pole musi mieć nazwę.
 	Everyone	Wszyscy
 	Exactly	Dokładnie
@@ -1049,7 +1049,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Immersive\nReader	Czytnik\nimmersyjny
 	Imported 1 source	Zaimportowano 1 źródło
 	Imported {n} sources	Zaimportowano źródła: {n}
-	In Default apps, choose WordCraft for the document types you want it to open.	W Aplikacjach domyślnych wybierz WordCraft dla typów dokumentów, które ma otwierać.
+	In Default apps, choose Warkah for the document types you want it to open.	W Aplikacjach domyślnych wybierz Warkah dla typów dokumentów, które ma otwierać.
 	In equations, typing a name after a backslash replaces it with its symbol.	W równaniach nazwa wpisana po ukośniku odwrotnym jest zastępowana symbolem.
 	In Front of Text	Przed tekstem
 	In Line with Text	Równo z tekstem
@@ -1176,7 +1176,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Keep lines together	Zachowaj wiersze razem
 	Keep me around	Zostań ze mną
 	Keep Text Only	Zachowaj tylko tekst
-	Keep the password somewhere safe: without it nobody, WordCraft included, can open the document. Leave both boxes empty to remove the password.	Przechowuj hasło w bezpiecznym miejscu: bez niego nikt, również WordCraft, nie otworzy dokumentu. Pozostaw oba pola puste, aby usunąć hasło.
+	Keep the password somewhere safe: without it nobody, Warkah included, can open the document. Leave both boxes empty to remove the password.	Przechowuj hasło w bezpiecznym miejscu: bez niego nikt, również Warkah, nie otworzy dokumentu. Pozostaw oba pola puste, aby usunąć hasło.
 	Keep with Next	Razem z następnym
 	Keep with next	Razem z następnym
 	Keeps the fonts and formatting of the copied text.	Zachowuje czcionki i formatowanie skopiowanego tekstu.
@@ -1315,7 +1315,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Mail Merge	Korespondencja seryjna
 	Mailings	Korespondencja
 	Main entry:	Pozycja główna:
-	Make WordCraft the default for Word documents…	Ustaw WordCraft jako domyślny dla dokumentów Word…
+	Make Warkah the default for Word documents…	Ustaw Warkah jako domyślny dla dokumentów Word…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Powiększa lub zmniejsza wstążkę, menu i okna dialogowe. Automatycznie oznacza skalowanie ekranu ustawione w systemie; 100% to jeden piksel ekranu na punkt. Powiększenie dokumentu ustawia się osobno.
 	Manage Sources	Zarządzaj źródłami
 	Manage Styles	Zarządzaj stylami
@@ -1419,8 +1419,8 @@ numerals	Hindi	Arabsko-indyjskie
 	New documents will use this page setup.	Nowe dokumenty będą używać tych ustawień strony.
 	New documents will use this paragraph formatting.	Nowe dokumenty będą używać tego formatowania akapitu.
 	New documents will use this style.	Nowe dokumenty będą używać tego stylu.
-	New documents will use WordCraft's built-in formatting.	Nowe dokumenty będą używać wbudowanego formatowania WordCraft.
-	New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?	Nowe dokumenty będą używać wbudowanego formatowania WordCraft. Zapisanych ustawień domyślnych nie da się odzyskać. Zresetować?
+	New documents will use Warkah's built-in formatting.	Nowe dokumenty będą używać wbudowanego formatowania Warkah.
+	New documents will use Warkah's built-in formatting. Your saved defaults can't be recovered. Reset?	Nowe dokumenty będą używać wbudowanego formatowania Warkah. Zapisanych ustawień domyślnych nie da się odzyskać. Zresetować?
 	New Drawing Canvas	Nowa kanwa rysunku
 	New Entry	Nowy wpis
 	New Label	Nowa etykieta
@@ -1471,7 +1471,7 @@ numerals	Hindi	Arabsko-indyjskie
 	No Soft Edges	Bez zmiękczonych krawędzi
 	No sources yet.	Nie ma jeszcze źródeł.
 	No Spacing	Bez odstępów
-	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Nie zainstalowano słownika pisowni dla języka: {language}, więc tekst nie jest sprawdzany. WordCraft szuka słownika Hunspell {name} w folderze WORDCRAFT_DICTIONARIES i w typowych lokalizacjach systemowych.
+	No spelling dictionary for {language} is installed, so it isn't checked. Warkah looks for the Hunspell dictionary {name} in the WARKAH_DICTIONARIES folder and in the usual system locations.	Nie zainstalowano słownika pisowni dla języka: {language}, więc tekst nie jest sprawdzany. Warkah szuka słownika Hunspell {name} w folderze WARKAH_DICTIONARIES i w typowych lokalizacjach systemowych.
 	No templates match your search.	Żaden szablon nie pasuje do wyszukiwania.
 	No Transform	Bez przekształcenia
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Nie ma jeszcze wyrazów. Polecenie Dodaj do słownika użyte na błędnym wyrazie umieszcza go tutaj.
@@ -1541,7 +1541,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Offset: Top Right	Przesunięcie: w górę i w prawo
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Stare klawisze menu: Alt, {keys}. Pisz dalej lub naciśnij Esc, aby anulować.
 	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Włączone: kursor płynnie przesuwa się na nowe miejsce podczas pisania lub używania strzałek, a jego miganie łagodnie wygasa. Wyłączone: kursor przeskakuje i miga skokowo.
-	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Włączone: WordCraft otwiera się na karcie Plik › Start z pustym dokumentem, szablonami i ostatnimi dokumentami. Wyłączone: otwiera pusty dokument.
+	On: Warkah opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Włączone: Warkah otwiera się na karcie Plik › Start z pustym dokumentem, szablonami i ostatnimi dokumentami. Wyłączone: otwiera pusty dokument.
 	One	Jedna
 	One half	Jedna druga
 	One label per recipient	Jedna etykieta na adresata
@@ -1558,11 +1558,11 @@ numerals	Hindi	Arabsko-indyjskie
 	Only the allowed styles can be applied.	Można stosować tylko dozwolone style.
 	Only web (http, https) and email (mailto) links can be followed	Otwierać można tylko linki internetowe (http, https) i e-mailowe (mailto)
 	Open a document first	Najpierw otwórz dokument
-	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	Otwórz plik we własnej przeglądarce plików programu WordCraft, gdy systemowe okno wyboru pliku się nie pojawia.
+	Open a file with Warkah's own browser when the system file dialog doesn't appear.	Otwórz plik we własnej przeglądarce plików programu Warkah, gdy systemowe okno wyboru pliku się nie pojawia.
 	OpenDocument Text (*.odt)	Tekst OpenDocument (*.odt)
 	Opening print dialog…	Otwieranie okna drukowania…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	Od teraz pliki .docx, .doc, .rtf i .odt oraz szablony Word otwierają się w WordCraft.
-	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	Otwiera Ustawienia › Aplikacje domyślne, gdzie wybierasz WordCraft dla .docx i innych typów dokumentów.
+	Opens .docx, .doc, .rtf and .odt files and Word templates with Warkah from now on.	Od teraz pliki .docx, .doc, .rtf i .odt oraz szablony Word otwierają się w Warkah.
+	Opens Settings › Default apps, where you choose Warkah for .docx and the other document types.	Otwiera Ustawienia › Aplikacje domyślne, gdzie wybierasz Warkah dla .docx i innych typów dokumentów.
 	Operator	Operator
 	Operator Structures	Struktury operatorów
 	Operators	Operatory
@@ -1837,7 +1837,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Replay	Odtwórz
 	Research	Badania
 	Researcher	Badacz
-	Researcher needs an online service; WordCraft keeps your documents offline.	Badacz wymaga usługi online, a WordCraft przechowuje Twoje dokumenty offline.
+	Researcher needs an online service; Warkah keeps your documents offline.	Badacz wymaga usługi online, a Warkah przechowuje Twoje dokumenty offline.
 	Reset All…	Resetuj wszystko…
 	Reset Character Formatting	Resetuj formatowanie znaków
 	Reset Crop	Resetuj przycięcie
@@ -2054,7 +2054,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Show the equation on a line of its own	Wyświetl równanie w osobnym wierszu
 	Show the mini toolbar when text is selected	Pokazuj minipasek narzędzi po zaznaczeniu tekstu
 	Show the ribbon	Pokaż wstążkę
-	Show the Start screen when WordCraft starts	Pokazuj ekran startowy po uruchomieniu programu WordCraft
+	Show the Start screen when Warkah starts	Pokazuj ekran startowy po uruchomieniu programu Warkah
 	Show the tips you asked not to see again.	Ponownie pokazuje porady, które ukryto.
 	Show/Hide ¶	Pokaż/ukryj ¶
 	Show/Hide ¶ ({key}) shows the spaces, tabs and breaks hiding in your text.	Pokaż/ukryj ¶ ({key}) pokazuje spacje, tabulatory i podziały ukryte w tekście.
@@ -2286,7 +2286,7 @@ numerals	System	Systemowe
 	The margins don't fit on a page this size; make the margins smaller first.	Marginesy nie mieszczą się na stronie tego rozmiaru; najpierw zmniejsz marginesy.
 	The measurement must be between {min} and {max}.	Miara musi być z zakresu od {min} do {max}.
 	The new style takes the formatting of the current paragraph.	Nowy styl przejmie formatowanie bieżącego akapitu.
-	The Normal template couldn't be read, so this document uses WordCraft's built-in formatting.	Nie udało się odczytać szablonu Normalny, więc ten dokument używa wbudowanego formatowania WordCraft.
+	The Normal template couldn't be read, so this document uses Warkah's built-in formatting.	Nie udało się odczytać szablonu Normalny, więc ten dokument używa wbudowanego formatowania Warkah.
 	The number must be a divisor of {max}.	Liczba musi być dzielnikiem liczby {max}.
 	The number must be between 1 and {max}.	Liczba musi być z zakresu od 1 do {max}.
 	the paragraph is empty	akapit jest pusty
@@ -2298,7 +2298,7 @@ numerals	System	Systemowe
 	The spelling and grammar check is complete.	Sprawdzanie pisowni i gramatyki zostało zakończone.
 	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Nie udało się odczytać słownika pisowni dla języka {language}, więc pisownia nie jest sprawdzana. Plik: {file}. Przyczyna: {reason}
 	the Spike is empty	zbieracz jest pusty
-	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systemowe okno wyboru pliku jest niedostępne, więc WordCraft pokazuje własne. Aby korzystać z okna systemowego, zainstaluj portal wyboru plików (np. xdg-desktop-portal-gtk) lub zenity.
+	The system file dialog isn't available, so Warkah shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systemowe okno wyboru pliku jest niedostępne, więc Warkah pokazuje własne. Aby korzystać z okna systemowego, zainstaluj portal wyboru plików (np. xdg-desktop-portal-gtk) lub zenity.
 	The text at the insertion point is marked Do not check spelling or grammar.	Tekst w punkcie wstawiania jest oznaczony: Nie sprawdzaj pisowni ani gramatyki.
 	The time right now	Bieżąca godzina
 	Theme Colors	Kolory motywu
@@ -2318,7 +2318,7 @@ numerals	System	Systemowe
 	Thick Frame	Gruba ramka
 	Thin	Cienkie
 	This cannot be undone. Your original file stays unchanged.	Tej operacji nie można cofnąć. Oryginalny plik pozostaje bez zmian.
-	this chart was made in another program: WordCraft shows it but can't edit it	ten wykres został utworzony w innym programie: WordCraft go wyświetla, ale nie może go edytować
+	this chart was made in another program: Warkah shows it but can't edit it	ten wykres został utworzony w innym programie: Warkah go wyświetla, ale nie może go edytować
 	This document	Ten dokument
 	This document has no bookmarks.	This document has no bookmarks.
 	This document only?	Tylko tego dokumentu?
@@ -2332,7 +2332,7 @@ numerals	System	Systemowe
 	This section	Ta sekcja
 	this session has no Normal template (headless or without preferences)	ta sesja nie ma szablonu Normalny (bez interfejsu lub bez preferencji)
 	this session has no Normal template (headless or without preferences): use "scope": "document"	ta sesja nie ma szablonu Normalny (bez interfejsu lub bez preferencji): użyj "scope": "document"
-	this SmartArt was made in another program: WordCraft shows it but can't edit it	ta grafika SmartArt została utworzona w innym programie: WordCraft ją wyświetla, ale nie może jej edytować
+	this SmartArt was made in another program: Warkah shows it but can't edit it	ta grafika SmartArt została utworzona w innym programie: Warkah ją wyświetla, ale nie może jej edytować
 	this text box is already linked: break the link first	to pole tekstowe jest już połączone: najpierw przerwij połączenie
 	Three	Trzy
 	Through	Przyległe
@@ -2344,7 +2344,7 @@ preview	Title	Tytuł
 	Title Bar	Pasek tytułu
 	Title from the document properties	Tytuł z właściwości dokumentu
 	Title:	Tytuł:
-	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Aby otwierać dokumenty Word domyślnie w WordCraft: zaznacz jeden w Finderze, wybierz Plik › Pokaż info, wybierz WordCraft w „Otwórz za pomocą”, a następnie kliknij „Zmień wszystkie”.
+	To open Word documents with Warkah by default: select one in Finder, choose File › Get Info, pick Warkah under Open with, then click Change All.	Aby otwierać dokumenty Word domyślnie w Warkah: zaznacz jeden w Finderze, wybierz Plik › Pokaż info, wybierz Warkah w „Otwórz za pomocą”, a następnie kliknij „Zmień wszystkie”.
 	To:	Do:
 	TOA Heading	Nagłówek spisu źródeł
 	TOC Heading	Nagłówek spisu treści
@@ -2513,8 +2513,8 @@ preview	Title	Tytuł
 	Word XML Document (*.xml)	Dokument XML programu Word (*.xml)
 	WordArt	WordArt
 	WordArt Styles	Style WordArt
-	WordCraft	WordCraft
-	WordCraft is now the default app for Word documents.	WordCraft jest teraz domyślną aplikacją dla dokumentów Word.
+	Warkah	Warkah
+	Warkah is now the default app for Word documents.	Warkah jest teraz domyślną aplikacją dla dokumentów Word.
 	Words only	Tylko wyrazy
 	Wrap Text	Zawijaj tekst
 	Wrap Text Sides	Strony zawijania tekstu
@@ -2548,7 +2548,7 @@ preview	Title	Tytuł
 	{language} (no dictionary)	{language} (brak słownika)
 	{language} is now the document's default language.	{language} to teraz domyślny język dokumentu.
 	{language}: no dictionary found	{language}: nie znaleziono słownika
-	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft nie sprawdza jeszcze pisowni ani gramatyki w tym języku.
+	{language}: Warkah doesn't check spelling or grammar in this language yet.	{language}: Warkah nie sprawdza jeszcze pisowni ani gramatyki w tym języku.
 	{language}: {file}	{language}: {file}
 	{language}: {file} (unreadable: {reason})	{language}: {file} (nie można odczytać: {reason})
 	{names} and {n} more	{names} i {n} więcej
@@ -2588,7 +2588,7 @@ preview	Title	Tytuł
 	Grammar built in	Gramatyka wbudowana
 	Install spelling ({size})	Zainstaluj pisownię ({size})
 	Its dictionary couldn't be read: {reason}	Nie udało się odczytać jego słownika: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	Pobieranie jest wyłączone. Kliknięcie „Dodaj język…” lub „Zainstaluj” włącza je: WordCraft pobiera wtedy pakiety językowe i czcionki z GitHuba.
+	Downloading is off. Clicking Add a language… or Install turns it on: Warkah then downloads language packs and fonts from GitHub.	Pobieranie jest wyłączone. Kliknięcie „Dodaj język…” lub „Zainstaluj” włącza je: Warkah pobiera wtedy pakiety językowe i czcionki z GitHuba.
 	Search:	Szukaj:
 	Dutch, Nederlands or nl	Niderlandzki, Nederlands lub nl
 	No languages to show yet.	Nie ma jeszcze języków do wyświetlenia.
