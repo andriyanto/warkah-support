@@ -18,6 +18,11 @@ Keduanya **bahan uji**, bukan paket jadi: jumlah soalnya sedikit dan belum ditin
 3. Ganti angkanya. Angka di luar batas ditolak dengan alasannya; angka yang tidak masuk akal
    bersama-sama (misalnya jawaban benar melebihi soal yang dijawab) diberi peringatan.
 4. Halaman pertama berisi soal, halaman kedua kunci dan pembahasan beserta rumusnya.
+5. Untuk paket A, B, C: di bawah tab Inputs ada **Question packets**. Pilih jumlahnya lalu
+   **Make packets**. Hasilnya dokumen baru: soal yang sama dengan angka berbeda untuk tiap
+   paket (paket A memakai angka templat), huruf paket di judul dan kaki halaman, dan satu tabel
+   kunci di halaman akhir. Templatnya sendiri tidak berubah. Perlu versi Warkah yang memuat
+   tombol itu.
 
 Di Microsoft Word berkasnya terbuka dengan angka terakhir; hitung ulang hanya di Warkah.
 
