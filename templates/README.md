@@ -1,0 +1,36 @@
+# Templat soal
+
+Templat untuk Warkah: dokumen .docx biasa yang angkanya diganti lewat panel Formula, tab
+**Inputs**. Soal dan kuncinya ikut terhitung ulang. Galeri yang menampilkan folder ini di dalam
+aplikasi belum ada; untuk sekarang, buka berkasnya langsung.
+
+| Berkas | Isi |
+|---|---|
+| `Latihan TKA Matematika.docx` | 4 soal uraian: nilai lomba, model linear, lintasan bola memantul, deret aritmetika |
+| `Latihan TKA Fisika.docx` | 3 soal uraian: kalor campuran air, resultan perpindahan, gerak melingkar beraturan |
+
+Keduanya **bahan uji**, bukan paket jadi: jumlah soalnya sedikit dan belum ditinjau guru.
+
+## Cara memakai
+
+1. Buka berkasnya di Warkah (versi yang memuat tab Inputs).
+2. Buka **View ▸ Formula Pane**, lalu tab **Inputs**.
+3. Ganti angkanya. Angka di luar batas ditolak dengan alasannya; angka yang tidak masuk akal
+   bersama-sama (misalnya jawaban benar melebihi soal yang dijawab) diberi peringatan.
+4. Halaman pertama berisi soal, halaman kedua kunci dan pembahasan beserta rumusnya.
+
+Di Microsoft Word berkasnya terbuka dengan angka terakhir; hitung ulang hanya di Warkah.
+
+## Cara dibuat
+
+Keduanya ditulis oleh uji `problem_templates` di repo aplikasi
+(`crates/engine/tests/it/problem_templates.rs`), yang juga memeriksa kuncinya:
+
+```sh
+WARKAH_WRITE_TEMPLATES=/path/ke/templates cargo test -p warkah-engine --test it problem_templates
+```
+
+Mengubah templat berarti mengubah uji itu dan menjalankannya lagi. Kalimat dan angkanya karya
+proyek Warkah sendiri; tipe soalnya umum dipakai pada latihan TKA SMA.
+
+Setiap templat di sini harus karya proyek Warkah sendiri atau berlisensi untuk disebarkan ulang.
