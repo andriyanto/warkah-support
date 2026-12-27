@@ -8,8 +8,9 @@ aplikasi belum ada; untuk sekarang, buka berkasnya langsung.
 |---|---|
 | `Latihan TKA Matematika.docx` | 4 soal uraian: nilai lomba, model linear, lintasan bola memantul, deret aritmetika |
 | `Latihan TKA Fisika.docx` | 3 soal uraian: kalor campuran air, resultan perpindahan, gerak melingkar beraturan |
+| `Latihan TKA Matematika Pilihan Ganda.docx` | 2 soal pilihan ganda (A–E): nilai lomba, deret aritmetika. Opsi dan huruf kuncinya ikut berubah bersama angkanya |
 
-Keduanya **bahan uji**, bukan paket jadi: jumlah soalnya sedikit dan belum ditinjau guru.
+Semuanya **bahan uji**, bukan paket jadi: jumlah soalnya sedikit dan belum ditinjau guru.
 
 ## Cara memakai
 
@@ -25,6 +26,15 @@ Keduanya **bahan uji**, bukan paket jadi: jumlah soalnya sedikit dan belum ditin
    tombol itu.
 
 Di Microsoft Word berkasnya terbuka dengan angka terakhir; hitung ulang hanya di Warkah.
+
+## Pilihan ganda
+
+Pada templat pilihan ganda, lima opsi tiap soal dihitung dari jawabannya: pengecoh yang
+ditulis penulis sebagai rumus kesalahan umum (misalnya lupa membagi dua), lalu angka di
+sekitar jawaban benar sampai genap lima. Letak jawaban benar diacak, dan tiap paket A, B, C
+mendapat angka dan urutan opsi sendiri; tabel kuncinya berisi huruf. Perlu versi Warkah yang
+memuat pilihan ganda; di versi sebelumnya opsinya tampil seperti saat disimpan dan tidak ikut
+berubah.
 
 ## Cara dibuat
 
