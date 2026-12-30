@@ -2489,3 +2489,984 @@ template	Letter	Surat
 	Uruguay	Uruguay
 	Venezuela	Venezuela
 	South Africa	Afrika Selatan
+
+# Interface themes: Muted Teal, themes of the user's own, and the Theme Editor (Warkah).
+	Theme Editor	Editor Tema
+	My theme	Tema saya
+	Custom · based on {base}	Kustom · berdasarkan {base}
+	The page of a document stays white, and each reviewer keeps their own colour.	Halaman dokumen tetap putih, dan tiap peninjau tetap memakai warnanya sendiri.
+	White text	Teks putih
+	{text} on {under}	{text} di atas {under}
+	Readability check	Pemeriksaan keterbacaan
+	Everything can be read	Semuanya terbaca
+	{n} too faint · the theme can still be saved	{n} terlalu pudar · tema tetap bisa disimpan
+	Fix	Perbaiki
+	Fix {name}	Perbaiki {name}
+	Pick the nearest colour that can be read	Pilih warna terdekat yang terbaca
+	good	baik
+	too faint	terlalu pudar
+	Theme name	Nama tema
+	Based on	Berdasarkan
+	Start from a colour	Mulai dari satu warna
+	{name} · the colours below follow it	{name} · warna di bawah mengikutinya
+	Pick one, or set the Accent below	Pilih satu, atau atur Aksen di bawah
+	{name} colour	Warna {name}
+	{name} value	Nilai {name}
+	{name} follows the Accent	{name} mengikuti Aksen
+	Follows the Accent	Mengikuti Aksen
+	From {base}	Dari {base}
+	Follow the Accent again	Ikuti Aksen lagi
+	Back to {base}'s colour	Kembali ke warna {base}
+	Reset {name}	Atur ulang {name}
+	Preview of the theme	Pratinjau tema
+	Updates as you edit	Langsung berubah
+	Document – Warkah	Dokumen – Warkah
+	Periodic Report	Laporan Berkala
+	This report holds the	Laporan ini memuat
+	selected words	kata yang dipilih
+	of a field visit.	dari kunjungan lapangan.
+	Page 1 of 3	Halaman 1 dari 3
+	Add a theme file to your themes	Tambahkan berkas tema ke tema Anda
+	Write this theme as a file to share	Tulis tema ini sebagai berkas untuk dibagikan
+	Reset to {base}	Atur ulang ke {base}
+	My themes	Tema saya
+	New theme	Tema baru
+	Delete {name}	Hapus {name}
+	There is already a theme named {name}. Give this one another name.	Sudah ada tema bernama {name}. Beri tema ini nama lain.
+	File tab, OK, slider	Tab Berkas, OK, penggeser
+	Accent text	Teks aksen
+	Active tab, headings	Tab aktif, judul
+	On accent	Di atas aksen
+	Text on the accent	Teks di atas aksen
+	Active button	Tombol aktif
+	Bold when on, tiles	Tebal saat aktif, ubin
+	Text selection	Pilihan teks
+	Selected words	Kata yang dipilih
+	Hover	Sorot
+	Under the pointer	Di bawah penunjuk
+	Pressed	Ditekan
+	While clicked	Saat diklik
+	Side menu	Menu samping
+	File page, dialogs	Halaman Berkas, dialog
+	Side menu item	Butir menu samping
+	The chosen page	Halaman yang dipilih
+	Side menu note	Catatan menu samping
+	Its second line	Baris keduanya
+	Section heading	Judul bagian
+	Small headings	Judul kecil
+	Menu hover	Sorot menu
+	Item under the pointer	Butir di bawah penunjuk
+	Title bars	Bilah judul
+	Header text	Teks header
+	Titles	Judul
+	Header text, dim	Teks header, redup
+	Second-rank text	Teks tingkat kedua
+	Header text, off	Teks header, nonaktif
+	Unavailable	Tidak tersedia
+	Header hover	Sorot header
+	Header outline	Garis tepi header
+	Boxes on the header	Kotak di header
+	Header accent	Aksen header
+	Marks on the header	Tanda di header
+	Title row	Baris judul
+	Quick access, search	Akses cepat, pencarian
+	Tab strip	Deretan tab
+	Behind the tabs	Di belakang tab
+	Behind the buttons	Di belakang tombol
+	Group label	Label grup
+	Clipboard, Font…	Clipboard, Font…
+	Status bar	Bilah status
+	Foot of the window	Kaki jendela
+	Side panes, bars	Panel samping, bilah
+	Thin rules	Garis tipis
+	Strong border	Batas tegas
+	Frames, menus	Bingkai, menu
+	Labels, menus	Label, menu
+	Dim text	Teks redup
+	Hints, notes	Petunjuk, catatan
+	Disabled text	Teks nonaktif
+	Faint text	Teks pudar
+	Smallest notes	Catatan terkecil
+	Field label	Label kotak isian
+	Beside a box	Di samping kotak
+	Ribbon icons	Ikon pita
+	Text boxes, lists	Kotak teks, daftar
+	Box outline	Garis tepi kotak
+	Around a box	Di sekeliling kotak
+	Field outline	Garis tepi kotak isian
+	In dialogs	Di dialog
+	Tile outline	Garis tepi ubin
+	Effect tiles	Ubin efek
+	Menu	Menu
+	Drop-down menus	Menu tarik-turun
+	Light rule	Garis terang
+	Between sections	Di antara bagian
+	Placeholder	Pengganti teks
+	Bars for text	Batang pengganti teks
+	Behind a preview	Di belakang pratinjau
+	Close, hover	Tutup, disorot
+	Close, pressed	Tutup, ditekan
+	Close mark	Tanda tutup
+	The mark on it	Tanda di atasnya
+	Behind the page	Di belakang halaman
+	Page shadow	Bayangan halaman
+	Around the page	Di sekeliling halaman
+	Inside the margins	Di dalam margin
+	Ruler margin	Margin penggaris
+	Outside the margins	Di luar margin
+	Ruler marks	Tanda penggaris
+	Ticks and numbers	Garis skala dan angka
+	Handle	Pegangan
+	Picture corners	Sudut gambar
+	Handle shadow	Bayangan pegangan
+	Under a handle	Di bawah pegangan
+	Guide	Garis bantu
+	Alignment lines	Garis perataan
+	Equation frame	Bingkai persamaan
+	Around an equation	Di sekeliling persamaan
+	Crop handle	Pegangan pangkas
+	While cropping	Saat memangkas
+	Crop shade	Bayangan pangkas
+	The part cut away	Bagian yang dipotong
+	Balloon	Balon
+	Comment cards	Kartu komentar
+	Markup area	Area markah
+	Beside the page	Di samping halaman
+	Markup edge	Tepi area markah
+	Its border	Batasnya
+	On a balloon	Di balon
+	Links, information	Tautan, informasi
+	Errors	Kesalahan
+	Accent & selection	Aksen & pilihan
+	The colour of what is chosen, active or in focus	Warna untuk yang dipilih, aktif, atau sedang difokus
+	Window & ribbon	Jendela & pita
+	The window's frame, the tabs and the ribbon	Bingkai jendela, tab, dan pita
+	Text & icons	Teks & ikon
+	What you read on the interface	Yang Anda baca di antarmuka
+	Boxes & buttons	Kotak & tombol
+	Where you type and what you click	Tempat Anda mengetik dan yang Anda klik
+	Document area	Area dokumen
+	Around the page; the page itself stays white	Di sekeliling halaman; halamannya sendiri tetap putih
+	Review & markup	Tinjauan & markah
+	Comments, changes and status colours	Komentar, perubahan, dan warna status
+	Muted teal	Teal kalem
+	Steel blue	Biru baja
+	Maroon	Marun
+	Dusty purple	Ungu pudar
+	Warkah green	Hijau Warkah
+	There is no themes folder to keep a theme in.	Tidak ada folder tema untuk menyimpan tema.
+	Warkah themes	Tema Warkah
+	Theme {name} added	Tema {name} ditambahkan
+	Theme {name} exported	Tema {name} diekspor
+	Make a theme of your own	Buat tema Anda sendiri
+	Customize Theme…	Kustomisasi Tema…
+	Import Theme…	Impor Tema…
+	Muted Teal	Teal Kalem
+
+# Warkah's own features and wording added since the copy: the Font and Modify Style dialogs,
+# formulas and problem sheets, canvases and shapes, Notulen Offline and transcription, the agent
+# pane, Language packs, recovery, printing, and the reasons a command gives for being off.
+	(Use Latin font)	(Gunakan font Latin)
+	*Bold* and _italic_ as real formatting	*Tebal* dan _miring_ menjadi format sungguhan
+	+Body is the theme's font for body text. The document's theme decides which font is used: now {font}.	+Body adalah font tema untuk teks isi. Tema dokumen menentukan font yang dipakai: sekarang {font}.
+	+Headings is the theme's font for headings. The document's theme decides which font is used: now {font}.	+Headings adalah font tema untuk judul. Tema dokumen menentukan font yang dipakai: sekarang {font}.
+	1. Downloading the engine	1. Mengunduh mesin
+	12-Point Star	Bintang 12 Sudut
+	16-Point Star	Bintang 16 Sudut
+	2. Downloading the model	2. Mengunduh model
+	24-Point Star	Bintang 24 Sudut
+	3. Checking that the files are whole	3. Memeriksa keutuhan berkas
+	32-Point Star	Bintang 32 Sudut
+	4-Point Star	Bintang 4 Sudut
+	5-Point Star	Bintang 5 Sudut
+	6-Point Star	Bintang 6 Sudut
+	8-Point Star	Bintang 8 Sudut
+	A font that doesn't have a feature is drawn without it. The preview shows the numbers and letter pairs these change.	Font yang tidak punya suatu fitur digambar tanpa fitur itu. Pratinjau menampilkan angka dan pasangan huruf yang diubahnya.
+	A frame places the paragraph apart from the text, which can flow around it.	Bingkai menempatkan paragraf terpisah dari teks, yang dapat mengalir di sekelilingnya.
+	A free, open-source word processor written from scratch in Rust.	Pengolah kata gratis dan sumber terbuka, ditulis dari nol dengan Rust.
+	A recording is already under way in this window.	Perekaman sedang berlangsung di jendela ini.
+	A recording is still being made or written out in this window.	Rekaman masih dibuat atau dituliskan di jendela ini.
+	A recording is still being made or written out. Finish or stop it before closing Warkah.	Rekaman masih dibuat atau dituliskan. Selesaikan atau hentikan sebelum menutup Warkah.
+	A recording is still being written out. Stop it, or wait for it to finish, before closing this window.	Rekaman masih dituliskan. Hentikan, atau tunggu sampai selesai, sebelum menutup jendela ini.
+	A sample sentence 0123456789	Contoh kalimat 0123456789
+	A transcription is already under way in this window.	Transkripsi sedang berlangsung di jendela ini.
+	AI Agent	Agen AI
+	API key	Kunci API
+	Accept All Changes and Stop Tracking	Terima Semua Perubahan dan Hentikan Pelacakan
+	Accept and Move to Next	Terima dan Pindah ke Berikutnya
+	Add Blank Paragraphs Between	Tambahkan Paragraf Kosong di Antaranya
+	Add Term	Tambah Istilah
+	Add a cover template from another folder to your own covers	Tambahkan templat sampul dari folder lain ke sampul Anda
+	Add a file	Tambah berkas
+	Add a period with double-space	Tambahkan titik dengan spasi ganda
+	Add a picture, a PDF, a document, a presentation or a text file for the agent to read. Video and sound cannot be read.	Tambahkan gambar, PDF, dokumen, presentasi, atau berkas teks untuk dibaca agen. Video dan suara tidak dapat dibaca.
+	Add check	Tambah pemeriksaan
+	Add to AutoCorrect	Tambahkan ke Koreksi Otomatis
+	Add to the Styles gallery	Tambahkan ke galeri Gaya
+	Adjust Shape	Atur Bentuk
+	Advanced Properties…	Properti Lanjutan…
+	Agent	Agen
+	Agent\nPane	Panel\nAgen
+	Align (Shift+click picks more shapes)	Ratakan (Shift+klik memilih bentuk lain)
+	Allow	Izinkan
+	Allow All	Izinkan Semua
+	Allow this and every other change to the document this request asks for.	Izinkan ini dan setiap perubahan lain pada dokumen yang diminta permintaan ini.
+	Allow this and every other web search and page this request asks for.	Izinkan ini dan setiap pencarian web serta halaman lain yang diminta permintaan ini.
+	Also File › Options › Advanced › Measurement units	Juga di Berkas › Opsi › Lanjutan › Measurement units
+	Alternate Process	Proses Alternatif
+	An update is available	Pembaruan tersedia
+	Another window is recording. Finish that recording first.	Jendela lain sedang merekam. Selesaikan rekaman itu dulu.
+	Answer	Jawaban
+	Applies the next time Warkah starts.	Berlaku saat Warkah dimulai berikutnya.
+	Arrange All	Susun Semua
+	Asian text font	Font teks Asia
+	Ask about the document, or say what to change…	Tanyakan tentang dokumen, atau katakan apa yang diubah…
+	Asks where to save it, then opens it.	Menanyakan tempat menyimpannya, lalu membukanya.
+	At the cursor	Di kursor
+	At:	Pada:
+	AutoCorrect Options…	Opsi Koreksi Otomatis…
+	Automatically add words to list (First Letter)	Tambahkan kata ke daftar secara otomatis (Huruf Pertama)
+	Automatically add words to list (INitial CAps)	Tambahkan kata ke daftar secara otomatis (DUa HUruf KApital)
+	Automatically update	Perbarui otomatis
+	Back	Kembali
+	Based on:	Berdasarkan:
+	Basic Shapes	Bentuk Dasar
+	Being processed	Sedang diproses
+	Block Arrows	Panah Blok
+	Block {n}	Blok {n}
+	Block {n} · p. {page}	Blok {n} · hlm. {page}
+	Bold Italic	Tebal Miring
+	Booklets: duplex on the short edge. Blank pages are added at the end.	Buklet: dupleks pada sisi pendek. Halaman kosong ditambahkan di akhir.
+	Bookmarks	Bookmark
+	Bright Green	Hijau Terang
+	Built-in Heading styles	Gaya Judul bawaan
+	By:	Sebesar:
+	Calculus & Series	Kalkulus & Deret
+	Callouts	Keterangan
+	Can be corrected before it is summarised	Dapat dikoreksi sebelum diringkas
+	Cancel printing	Batalkan pencetakan
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	Pembatalan tidak dapat dipastikan di sini. Driver printer mungkin masih memproses tugas itu. Jika muncul di antrean cetak sistem, batalkan di sana.
+	Canvas Pane	Panel Kanvas
+	Canvas {n}	Kanvas {n}
+	Canvases	Kanvas
+	Card	Kartu
+	Chaired by	Dipimpin oleh
+	Change File…	Ganti Berkas…
+	Change to:	Ubah menjadi:
+	Changes apply to every paragraph that uses this style.	Perubahan berlaku untuk setiap paragraf yang memakai gaya ini.
+	Changes apply to the selected text. Set As Default changes Normal text instead.	Perubahan berlaku untuk teks yang dipilih. Jadikan Bawaan mengubah teks Normal.
+	Change…	Ubah…
+	Check for\nUpdates…	Periksa\nPembaruan…
+	Check for Updates	Periksa Pembaruan
+	Checking for updates…	Memeriksa pembaruan…
+	Checking the sign-in…	Memeriksa status masuk…
+	Checking…	Memeriksa…
+	Checks	Pemeriksaan
+	Choose Audio…	Pilih Audio…
+	Choose a WAV or MP3 recording (M4A, FLAC and OGG are read too). Other formats are turned into WAV on their own.	Pilih rekaman WAV atau MP3 (M4A, FLAC, dan OGG juga dibaca). Format lain diubah menjadi WAV secara otomatis.
+	Choose an audio file first.	Pilih berkas audio dulu.
+	Choose another name for the recording.	Pilih nama lain untuk rekaman.
+	Civil Engineering	Teknik Sipil
+	Civil Engineering Symbols	Simbol Teknik Sipil
+	Claude Code cannot read video or sound files. Attach pictures, PDFs, documents or text.	Claude Code tidak dapat membaca berkas video atau suara. Lampirkan gambar, PDF, dokumen, atau teks.
+	Claude Code cannot read video or sound. The recording is ready under Transcribe Audio, at the top of this pane, to be written out as text.	Claude Code tidak dapat membaca video atau suara. Rekaman siap di Transkripsi Audio, di bagian atas panel ini, untuk dituliskan sebagai teks.
+	Claude Code is not installed on this computer.	Claude Code tidak terpasang di komputer ini.
+	Claude Code signs you in, in a terminal window and your browser. Warkah never sees your account.	Claude Code memasukkan Anda lewat jendela terminal dan browser. Warkah tidak pernah melihat akun Anda.
+	Clear all	Hapus semua
+	Click on the canvas to place the symbol, or drag to draw it at a size. Esc stops.	Klik pada kanvas untuk menempatkan simbol, atau seret untuk menggambarnya dengan ukuran tertentu. Esc menghentikan.
+	Close Document	Tutup Dokumen
+	Closing the window stops it. A transcript under way is lost; what the microphone recorded so far is kept.	Menutup jendela menghentikannya. Transkrip yang sedang berjalan hilang; yang sudah direkam mikrofon tetap disimpan.
+	Cloud	Awan
+	Column Edge	Tepi Kolom
+	Combinatorics	Kombinatorika
+	Complex script font	Font skrip kompleks
+	Connector	Konektor
+	Constants & Angles	Konstanta & Sudut
+	Continue from previous section	Lanjutkan dari bagian sebelumnya
+	Continue without restoring	Lanjutkan tanpa memulihkan
+	Convert Indents to Spaces	Ubah Inden menjadi Spasi
+	Convert Line Breaks to Paragraphs	Ubah Ganti Baris menjadi Paragraf
+	Convert Spaces to Indentation	Ubah Spasi menjadi Inden
+	Corporate Author	Penulis Lembaga
+	Correct	Benar
+	Could not save the preferences: {error}	Tidak dapat menyimpan preferensi: {error}
+	Couldn't get the list of languages: {error}	Tidak dapat mengambil daftar bahasa: {error}
+	Couldn't install: {error}	Tidak dapat memasang: {error}
+	Couldn't remove: {error}	Tidak dapat menghapus: {error}
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	Tidak dapat menyimpan {name}, jadi dokumen masih terbuka dan tidak ada yang hilang: {error}
+	Couldn't turn on downloading: {error}	Tidak dapat mengaktifkan pengunduhan: {error}
+	Cover Page Templates	Templat Halaman Sampul
+	Cover folders	Folder sampul
+	Cover page template (*.docx)	Templat halaman sampul (*.docx)
+	Create Minutes	Buat Notulen
+	Create Presentation	Buat Presentasi
+	Create Summary	Buat Ringkasan
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	Pangkas di halaman berlaku untuk gambar yang tidak diputar: atur Rotasi ke 0° dulu, atau gunakan kotak pangkas
+	Cube	Kubus
+	Current Document	Dokumen Saat Ini
+	Current record	Rekaman saat ini
+	Curved Down Arrow	Panah Melengkung ke Bawah
+	Curved Left Arrow	Panah Melengkung ke Kiri
+	Curved Right Arrow	Panah Melengkung ke Kanan
+	Curved Up Arrow	Panah Melengkung ke Atas
+	Cylinder	Silinder
+	Dark Blue	Biru Tua
+	Dark Red	Merah Tua
+	Dark Yellow	Kuning Tua
+	Dashed line: the baseline the text sits on	Garis putus-putus: garis dasar tempat teks berdiri
+	Decagon	Dekagon
+	Decimal comma (2,5)	Koma desimal (2,5)
+	Decimal point (2.5)	Titik desimal (2.5)
+	Decimals	Desimal
+	Decision	Keputusan
+	Decline	Tolak
+	Default microphone	Mikrofon bawaan
+	Default:	Bawaan:
+	Defined again with another value	Didefinisikan lagi dengan nilai lain
+	Defined in block {n}	Didefinisikan di blok {n}
+	Defined in this document	Didefinisikan di dokumen ini
+	Delay	Tunda
+	Delete Around Caret in Equation	Hapus di Sekitar Kursor dalam Persamaan
+	Delete Blank Paragraphs	Hapus Paragraf Kosong
+	Delete Blank Paragraphs in the Whole Document	Hapus Paragraf Kosong di Seluruh Dokumen
+	Delete Previous Sentence	Hapus Kalimat Sebelumnya
+	Diagonal Stripe	Garis Diagonal
+	Dimension	Dimensi
+	Direct Access Storage	Penyimpanan Akses Langsung
+	Discard the recovery copy of {name}?	Buang salinan pemulihan {name}?
+	Discard…	Buang…
+	Discussions	Diskusi
+	Discussions: github.com/andriyanto/warkah/discussions	Diskusi: github.com/andriyanto/warkah/discussions
+	Display server:	Server tampilan:
+	Dock Left	Tambat Kiri
+	Dock Right	Tambat Kanan
+	Document ({n})	Dokumen ({n})
+	Document Directory	Direktori Dokumen
+	Document background	Latar dokumen
+	Dodecagon	Dodekagon
+	Does not hold: {check}	Tidak terpenuhi: {check}
+	Dot-dot-dash	Titik-titik-garis
+	Double Brace	Kurung Kurawal Ganda
+	Double Bracket	Kurung Siku Ganda
+	Down Arrow	Panah Bawah
+	Down Ribbon	Pita Bawah
+	Download\nLatest…	Unduh\nTerbaru…
+	Download and Transcribe	Unduh dan Transkripsikan
+	Downloading the model: {done} of {total}	Mengunduh model: {done} dari {total}
+	Downloads: github.com/andriyanto/warkah-release/releases	Unduhan: github.com/andriyanto/warkah-release/releases
+	Drafting the minutes on this computer…	Menyusun notulen di komputer ini…
+	Drafting the notes: part {now} of {total}	Menyusun catatan: bagian {now} dari {total}
+	Drafting the summary on this computer…	Menyusun ringkasan di komputer ini…
+	Drag a box on the page around the pictures and shapes to select. Esc stops.	Seret kotak di halaman mengelilingi gambar dan bentuk untuk memilih. Esc menghentikan.
+	Drag on the canvas from one end of the measure to the other, then type the measure in Label. Esc stops.	Seret pada kanvas dari satu ujung ukuran ke ujung lainnya, lalu ketik ukurannya di Label. Esc menghentikan.
+	Drag on the page to draw the line; ends dropped on a shape stick to it. Esc stops.	Seret di halaman untuk menggambar garis; ujung yang dijatuhkan pada bentuk akan menempel. Esc menghentikan.
+	Drag on the page to draw the shape, or click to place it. Esc stops.	Seret di halaman untuk menggambar bentuk, atau klik untuk menempatkannya. Esc menghentikan.
+	Editing endnote	Menyunting catatan akhir
+	Editing footnote	Menyunting catatan kaki
+	Electrical Engineering	Teknik Elektro
+	Electrical Engineering Symbols	Simbol Teknik Elektro
+	Emphasis Mark	Tanda Penekanan
+	Emphasis mark:	Tanda penekanan:
+	End Show	Akhiri Peragaan
+	End of the slide show. Click to go back to the document.	Akhir peragaan slide. Klik untuk kembali ke dokumen.
+	Engine (Ollama {version})	Mesin (Ollama {version})
+	Engine (Ollama)	Mesin (Ollama)
+	Engine and Model	Mesin dan Model
+	Engineering	Teknik
+	Enter a number.	Masukkan angka.
+	Equations	Persamaan
+	Exponents & Logarithms	Eksponen & Logaritma
+	Export Cover Page	Ekspor Halaman Sampul
+	Export Transcript	Ekspor Transkrip
+	File type	Jenis berkas
+	Fills in as the work goes on	Terisi seiring pekerjaan berjalan
+	Finish Recording	Selesaikan Rekaman
+	Finish the recording under way before changing the folder.	Selesaikan rekaman yang sedang berlangsung sebelum mengganti folder.
+	First Record	Rekaman Pertama
+	Flat OpenDocument Text (*.fodt)	Teks OpenDocument Datar (*.fodt)
+	Flip the picked shape left to right	Balik bentuk yang dipilih dari kiri ke kanan
+	Float	Mengambang
+	Flowchart	Diagram Alir
+	Folded Corner	Sudut Terlipat
+	Folder path	Jalur folder
+	Follow the document's formula settings (Formula pane › Settings)	Ikuti pengaturan rumus dokumen (panel Rumus › Pengaturan)
+	Following paragraph	Paragraf berikutnya
+	Font style	Gaya font
+	Font, style, size, colour and underline	Font, gaya, ukuran, warna, dan garis bawah
+	For every formula in this document. One formula can write its result its own way from the Result tab beside it. Numbers are shown in your region's decimal separator; "Written with" is for a document that was written with the other one and no longer calculates.	Untuk setiap rumus di dokumen ini. Satu rumus dapat menuliskan hasilnya dengan caranya sendiri dari tab Hasil di sampingnya. Angka ditampilkan dengan pemisah desimal wilayah Anda; "Ditulis dengan" adalah untuk dokumen yang ditulis dengan pemisah lainnya dan tidak lagi menghitung.
+	Forget the API key. Requests then go with Claude Code's own sign-in.	Lupakan kunci API. Permintaan lalu memakai status masuk Claude Code sendiri.
+	Formatting a paragraph in this style changes the style, and every paragraph in it	Memformat paragraf bergaya ini mengubah gayanya, dan setiap paragraf yang memakainya
+	Formula Answers	Jawaban Rumus
+	Formula Checks	Pemeriksaan Rumus
+	Formula Info	Info Rumus
+	Formula Input	Masukan Rumus
+	Formula Pane	Panel Rumus
+	Formula Result Format	Format Hasil Rumus
+	Formula Settings	Pengaturan Rumus
+	Free space on the drive	Ruang kosong di drive
+	From now on Notulen Offline needs no internet.	Mulai sekarang Notulen Offline tidak memerlukan internet.
+	From:	Dari:
+	GPL-3.0-or-later, without any warranty. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors; modifications by andriyanto.	GPL-3.0-or-later, tanpa jaminan apa pun. Hak cipta (c) 2026 ArtCraft Team dan para kontributor WordCraft; modifikasi oleh andriyanto.
+	Get the list of languages again	Ambil lagi daftar bahasa
+	Getting the list of languages…	Mengambil daftar bahasa…
+	Give the folder's full address, from the drive on.	Berikan alamat lengkap folder, mulai dari drive.
+	Glossary	Glosarium
+	Go to Canvas	Buka Kanvas
+	Go to Formula	Buka Rumus
+	Go to Record	Buka Rekaman
+	Go to its definition	Buka definisinya
+	Gray-25%	Abu-abu 25%
+	Gray-50%	Abu-abu 50%
+	Grid Step	Langkah Kisi
+	Grid step	Langkah kisi
+	Group thousands	Kelompokkan ribuan
+	Grouped	Dikelompokkan
+	Hide until the caret leaves this block	Sembunyikan sampai kursor meninggalkan blok ini
+	Highlight:	Sorotan:
+	Horizontal position	Posisi horizontal
+	Horizontal position relative to	Posisi horizontal relatif terhadap
+	How many packets	Berapa paket
+	How they compare	Perbandingannya
+	How to install Claude Code	Cara memasang Claude Code
+	Hyperbolic	Hiperbolik
+	Ignore Once	Abaikan Sekali
+	Imported 1 source	1 sumber diimpor
+	Imported {n} sources	{n} sumber diimpor
+	Include label and number	Sertakan label dan nomor
+	Indent Leading Spaces	Jadikan Spasi Awal Inden
+	Indents to Leading Spaces	Inden menjadi Spasi Awal
+	Input	Masukan
+	Input: {input} new, {write} written to the cache, {read} read from the cache. Counted by Claude Code for this request.	Masukan: {input} baru, {write} ditulis ke cache, {read} dibaca dari cache. Dihitung oleh Claude Code untuk permintaan ini.
+	Inputs	Masukan
+	Insert Answer Letter	Sisipkan Huruf Jawaban
+	Insert Answer Options	Sisipkan Pilihan Jawaban
+	Insert Blank Paragraphs Between	Sisipkan Paragraf Kosong di Antaranya
+	Insert Formula Value	Sisipkan Nilai Rumus
+	Insert Unit	Sisipkan Satuan
+	Insert into Document	Sisipkan ke Dokumen
+	Insert letter	Sisipkan huruf
+	Insert options	Sisipkan pilihan
+	Insert value in text	Sisipkan nilai ke teks
+	Install	Pasang
+	Install ({size})	Pasang ({size})
+	Install Language Pack	Pasang Paket Bahasa
+	Install it from Anthropic, then open this pane again. Warkah does not include it.	Pasang dari Anthropic, lalu buka panel ini lagi. Warkah tidak menyertakannya.
+	Installed	Terpasang
+	Installing Notulen Offline	Memasang Notulen Offline
+	Installing turns on downloading of fonts and Language packs from GitHub.	Memasang akan mengaktifkan pengunduhan font dan Paket bahasa dari GitHub.
+	Installing… {percent}%	Memasang… {percent}%
+	Interface font:	Font antarmuka:
+	Internal Storage	Penyimpanan Internal
+	Inverse	Invers
+	Item Color	Warna Butir
+	Join Lines	Gabungkan Baris
+	Join the\nCommunity	Gabung\nKomunitas
+	Join the community	Gabung komunitas
+	Join the community (WhatsApp group)	Gabung komunitas (grup WhatsApp)
+	Keep Working	Tetap Bekerja
+	Kind of event	Jenis acara
+	L-Shape	Bentuk L
+	Label Position	Posisi Label
+	Label on the Inputs tab	Label di tab Masukan
+	Label text	Teks label
+	Language Packs	Paket Bahasa
+	Language data	Data bahasa
+	Language packs aren't available in the browser.	Paket bahasa tidak tersedia di browser.
+	Language packs come from a test source: {source}	Paket bahasa berasal dari sumber uji: {source}
+	Language packs need the font store folder, and there is none on this computer.	Paket bahasa memerlukan folder penyimpanan font, dan folder itu tidak ada di komputer ini.
+	Large numbers	Angka besar
+	Last Record	Rekaman Terakhir
+	Least	Paling sedikit
+	Left Arrow	Panah Kiri
+	Left Brace	Kurung Kurawal Kiri
+	Left Bracket	Kurung Siku Kiri
+	Left-Right Arrow	Panah Kiri-Kanan
+	Licence: {licence}. Source: {source}	Lisensi: {licence}. Sumber: {source}
+	Ligatures off: every letter stands alone.	Ligatur mati: setiap huruf berdiri sendiri.
+	Ligatures on: “ff”, “ffi” and “Th” join.	Ligatur hidup: “ff”, “ffi”, dan “Th” bersambung.
+	Ligatures:	Ligatur:
+	Line and page breaks	Pemisah baris dan halaman
+	Linux display server	Server tampilan Linux
+	List style	Gaya daftar
+	Loading the model…	Memuat model…
+	Local recovery is unavailable or still loading.	Pemulihan lokal tidak tersedia atau masih dimuat.
+	Lock anchor	Kunci jangkar
+	Look again whether Claude Code is signed in.	Periksa lagi apakah Claude Code sudah masuk.
+	Macro name:	Nama makro:
+	Magnetic Disk	Diska Magnetik
+	Make Question Packets	Buat Paket Soal
+	Make packets	Buat paket
+	Make sure the people in the meeting know it is being recorded. When it is finished, the recording goes straight into Upload Audio.	Pastikan peserta rapat tahu bahwa rapat direkam. Setelah selesai, rekaman langsung masuk ke Unggah Audio.
+	Make this document one to fill in: choose the numbers that are inputs and the variables that are answers.	Jadikan dokumen ini dokumen isian: pilih angka yang menjadi masukan dan variabel yang menjadi jawaban.
+	Make this font and size the default for Normal text	Jadikan font dan ukuran ini bawaan untuk teks Normal
+	Make {what} the default for Normal text in:	Jadikan {what} bawaan untuk teks Normal di:
+	Manual Input	Masukan Manual
+	Manual Operation	Operasi Manual
+	Meeting	Rapat
+	Memory	Memori
+	Minimum & Maximum	Minimum & Maksimum
+	Minutes (draft)	Notulen (draf)
+	Minutes Outline	Kerangka Notulen
+	Minutes with Claude	Notulen dengan Claude
+	Misheard spellings are replaced on their own before the transcript is shown and summarised. It is one list for every window.	Ejaan yang salah dengar diganti otomatis sebelum transkrip ditampilkan dan diringkas. Daftar ini satu untuk semua jendela.
+	Missing Fonts	Font yang Tidak Ada
+	More Underlines…	Garis Bawah Lainnya…
+	More options	Opsi lainnya
+	More tabs	Tab lainnya
+	Most	Paling banyak
+	Most digits after the decimal separator; trailing zeros are dropped	Jumlah digit terbanyak setelah pemisah desimal; nol di akhir dibuang
+	Move Connector Bend	Pindahkan Tekukan Konektor
+	Move Pane: {title}	Pindahkan Panel: {title}
+	Name of the recording	Nama rekaman
+	New\nConversation	Percakapan\nBaru
+	New Conversation	Percakapan Baru
+	New Problem Sheet	Lembar Soal Baru
+	Next paragraph style	Gaya paragraf berikutnya
+	Next paragraph style:	Gaya paragraf berikutnya:
+	Next sheet	Lembar berikutnya
+	Next slide	Slide berikutnya
+	No cover templates of your own yet.	Belum ada templat sampul milik Anda.
+	No cover templates were found.	Tidak ada templat sampul yang ditemukan.
+	No file chosen	Belum ada berkas dipilih
+	No folder to keep the recording in was found.	Tidak ditemukan folder untuk menyimpan rekaman.
+	No line	Tanpa garis
+	No new sources in that file	Tidak ada sumber baru di berkas itu
+	No other Warkah windows are open.	Tidak ada jendela Warkah lain yang terbuka.
+	No picture or shape lies wholly inside the box.	Tidak ada gambar atau bentuk yang seluruhnya berada di dalam kotak.
+	No recording chosen	Belum ada rekaman dipilih
+	No recording is under way.	Tidak ada perekaman yang sedang berlangsung.
+	No recovery copies.	Tidak ada salinan pemulihan.
+	No shapes on this canvas yet. Draw them from the Canvas tab.	Belum ada bentuk di kanvas ini. Gambar dari tab Kanvas.
+	No variables	Tidak ada variabel
+	Not a number	Bukan angka
+	Not grouped	Tidak dikelompokkan
+	Not in Dictionary	Tidak Ada di Kamus
+	Not installed	Tidak terpasang
+	Not installed — shown as	Tidak terpasang — ditampilkan sebagai
+	Not installed — shown as {font}	Tidak terpasang — ditampilkan sebagai {font}
+	Not now	Nanti saja
+	Not used	Tidak dipakai
+	Nothing of this type in the document.	Tidak ada yang berjenis ini di dokumen.
+	Nothing was said in the recording.	Tidak ada yang diucapkan dalam rekaman.
+	Notulen Offline cannot be installed on this kind of computer yet.	Notulen Offline belum dapat dipasang di komputer jenis ini.
+	Notulen Offline is not available on this computer.	Notulen Offline tidak tersedia di komputer ini.
+	Notulen Offline is ready	Notulen Offline siap
+	Notulen Offline uses a model that runs on this device.	Notulen Offline memakai model yang berjalan di perangkat ini.
+	Notulen Offline uses an AI engine that runs on this device. That engine is not installed yet.	Notulen Offline memakai mesin AI yang berjalan di perangkat ini. Mesin itu belum terpasang.
+	Number format:	Format angka:
+	Number forms:	Bentuk angka:
+	Number spacing:	Jarak angka:
+	Number style:	Gaya angka:
+	OK gives the style a list of its own: every paragraph in the style is numbered with it.	OK memberi gaya ini daftar sendiri: setiap paragraf bergaya ini dinomori dengannya.
+	Off-page Connector	Konektor Luar Halaman
+	Only text properties can be changed.	Hanya properti teks yang dapat diubah.
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Hanya Anda yang dapat mengaktifkan pengunduhan: klik tombolnya sendiri. Agen dapat memasang setelah diaktifkan.
+	Open Folder	Buka Folder
+	Open a document first	Buka dokumen dulu
+	Open it in your presentation program.	Buka di program presentasi Anda.
+	OpenDocument Text Template (*.ott)	Templat Teks OpenDocument (*.ott)
+	Or with an API key	Atau dengan kunci API
+	Order	Urutan
+	Original project: github.com/storytold/wordcraft	Proyek asal: github.com/storytold/wordcraft
+	Outline level:	Tingkat kerangka:
+	Oval Callout	Keterangan Oval
+	Page Number Format	Format Nomor Halaman
+	Page color	Warna halaman
+	Page numbering	Penomoran halaman
+	Pages in the range	Halaman dalam rentang
+	Pages per sheet	Halaman per lembar
+	Pane Options	Opsi Panel
+	Paragraph\nTools	Alat\nParagraf
+	Paragraph Tools	Alat Paragraf
+	Paragraphs in this style aren't numbered.	Paragraf bergaya ini tidak dinomori.
+	Parallelogram	Jajar Genjang
+	Part {n}	Bagian {n}
+	Paste your API key	Tempel kunci API Anda
+	Pentagon Arrow	Panah Pentagon
+	Predefined Process	Proses Terdefinisi
+	Preparation	Persiapan
+	Previous paragraph	Paragraf sebelumnya
+	Previous sheet	Lembar sebelumnya
+	Previous slide	Slide sebelumnya
+	Print Documents	Cetak Dokumen
+	Print in reverse order	Cetak dengan urutan terbalik
+	Printing cancelled. Nothing was sent to the printer.	Pencetakan dibatalkan. Tidak ada yang dikirim ke printer.
+	Problem Sheets	Lembar Soal
+	Problem sheets	Lembar soal
+	Processed on this device. Audio and transcripts are not sent to the internet.	Diproses di perangkat ini. Audio dan transkrip tidak dikirim ke internet.
+	Property names are 1–{max} characters.	Nama properti terdiri dari 1–{max} karakter.
+	Property values are at most {max} bytes.	Nilai properti paling banyak {max} byte.
+	Put the headings of minutes into the document, left empty to fill in, with the transcript under them.	Masukkan judul-judul notulen ke dokumen, dibiarkan kosong untuk diisi, dengan transkrip di bawahnya.
+	Put the paragraph in a frame	Tempatkan paragraf dalam bingkai
+	Put the transcript into the document, at the cursor.	Masukkan transkrip ke dokumen, di kursor.
+	Puts the letter of the right option at the caret	Menaruh huruf pilihan yang benar di kursor
+	Puts the question's five options, A to E, at the caret	Menaruh lima pilihan soal, A sampai E, di kursor
+	Puts this variable's value at the caret. It changes when the formula does.	Menaruh nilai variabel ini di kursor. Nilainya berubah saat rumusnya berubah.
+	Question	Soal
+	Question packets	Paket soal
+	Questions whose numbers you change on the Formula pane's Inputs tab; the answers follow. Make packets A, B, C from there.	Soal yang angkanya Anda ubah di tab Masukan pada panel Rumus; jawabannya mengikuti. Buat paket A, B, C dari sana.
+	Quick formatting	Format cepat
+	Reading Page Color	Warna Halaman Baca
+	Reading the cover templates…	Membaca templat sampul…
+	Ready to record	Siap merekam
+	Record	Rekam
+	Record from the microphone. Make sure the people in the meeting know it is being recorded.	Rekam dari mikrofon. Pastikan peserta rapat tahu bahwa rapat direkam.
+	Recording	Rekaman
+	Recording now	Sedang merekam
+	Recording saved as {path}	Rekaman disimpan sebagai {path}
+	Recordings	Rekaman
+	Recordings folder	Folder rekaman
+	Record…	Rekam…
+	Recovery copy	Salinan pemulihan
+	Recovery is disabled while this document has a password.	Pemulihan dinonaktifkan selama dokumen ini memakai kata sandi.
+	Rectangles	Persegi Panjang
+	Rectangular Callout	Keterangan Persegi Panjang
+	Reflection:	Pantulan:
+	Reject All Changes and Stop Tracking	Tolak Semua Perubahan dan Hentikan Pelacakan
+	Reject and Move to Next	Tolak dan Pindah ke Berikutnya
+	Relative to:	Relatif terhadap:
+	Remove Extra Spaces	Hapus Spasi Berlebih
+	Remove Extra Spaces in the Whole Document	Hapus Spasi Berlebih di Seluruh Dokumen
+	Remove Key	Hapus Kunci
+	Remove Language Pack	Hapus Paket Bahasa
+	Remove Leading Spaces	Hapus Spasi Awal
+	Remove Leading Spaces in the Whole Document	Hapus Spasi Awal di Seluruh Dokumen
+	Remove Line Breaks	Hapus Ganti Baris
+	Remove check	Hapus pemeriksaan
+	Remove from This Computer	Hapus dari Komputer Ini
+	Remove from list	Hapus dari daftar
+	Removed {count} documents from the recent list	{count} dokumen dihapus dari daftar terbaru
+	Removed {name} from the recent list	{name} dihapus dari daftar terbaru
+	Replace with	Ganti dengan
+	Report an Answer…	Laporkan Jawaban…
+	Requests are billed to the API key's account, by use.	Permintaan ditagihkan ke akun kunci API, sesuai pemakaian.
+	Reroute Connectors	Rutekan Ulang Konektor
+	Resize Pane	Ubah Ukuran Panel
+	Resize Together	Ubah Ukuran Bersama
+	Restore opens an unsaved copy. Your original file stays unchanged.	Pulihkan membuka salinan yang belum disimpan. Berkas asli Anda tidak berubah.
+	Result Unit	Satuan Hasil
+	Resume	Lanjutkan
+	Right Arrow	Panah Kanan
+	Right Brace	Kurung Kurawal Kanan
+	Right Bracket	Kurung Siku Kanan
+	Right Triangle	Segitiga Siku-siku
+	Ring	Cincin
+	Roots & Powers	Akar & Pangkat
+	Rotate 90°	Putar 90°
+	Rotate the picked shape 90°	Putar bentuk yang dipilih 90°
+	Round Diagonal Corner Rectangle	Persegi Panjang Sudut Diagonal Bulat
+	Round Same Side Corner Rectangle	Persegi Panjang Sudut Sesisi Bulat
+	Round Single Corner Rectangle	Persegi Panjang Satu Sudut Bulat
+	Rounded Rectangular Callout	Keterangan Persegi Panjang Bulat
+	Rounding & Values	Pembulatan & Nilai
+	Run	Jalankan
+	Runs Claude Code, the program you installed and signed in to. Warkah is not made or endorsed by Anthropic.	Menjalankan Claude Code, program yang Anda pasang dan masuki. Warkah tidak dibuat atau didukung oleh Anthropic.
+	Same as Previous	Sama seperti Sebelumnya
+	Sample text	Contoh teks
+	Save Key	Simpan Kunci
+	Save as PDF…	Simpan sebagai PDF…
+	Save it as a PowerPoint file.	Simpan sebagai berkas PowerPoint.
+	Save this document's cover page alone, to use as a cover in other documents.	Simpan halaman sampul dokumen ini saja, untuk dipakai sebagai sampul di dokumen lain.
+	Saved to {path}	Disimpan ke {path}
+	Scale Font Sizes	Skalakan Ukuran Font
+	Scale to paper size	Skalakan ke ukuran kertas
+	Scientific	Ilmiah
+	Screen Paper Color	Warna Kertas Layar
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Hanya di layar. Latar dokumen, cetakan, dan ekspor tetap memakai warnanya. Halaman gelap dan warna Mode Baca yang ditetapkan lebih diutamakan.
+	Screen paper color:	Warna kertas layar:
+	Search variables	Cari variabel
+	Section	Bagian
+	Select Canvas Member	Pilih Anggota Kanvas
+	Select a canvas to see its shapes.	Pilih kanvas untuk melihat bentuknya.
+	Select a canvas to set its paper.	Pilih kanvas untuk mengatur kertasnya.
+	Select a place in this document:	Pilih tempat di dokumen ini:
+	Select a property to change.	Pilih properti untuk diubah.
+	Select a shape, text box or drawing canvas to format it.	Pilih bentuk, kotak teks, atau kanvas gambar untuk memformatnya.
+	Send	Kirim
+	Sends the transcript to Claude, which drafts it into the document. Notulen Offline does this without sending anything.	Mengirim transkrip ke Claude, yang menyusunnya ke dalam dokumen. Notulen Offline melakukannya tanpa mengirim apa pun.
+	Separate Paragraphs	Pisahkan Paragraf
+	Separate text with	Pisahkan teks dengan
+	Set As Default Font	Jadikan Font Bawaan
+	Set Formula Input	Tetapkan Masukan Rumus
+	Set Up Notulen Offline	Siapkan Notulen Offline
+	Set adds the stop with this alignment and leader, or changes the stop at this position.	Atur menambahkan tab dengan perataan dan garis penuntun ini, atau mengubah tab pada posisi ini.
+	Set left- and first-indent with tabs and backspaces	Atur inden kiri dan inden pertama dengan tab dan backspace
+	Set the colors in the Text Pane to use custom colors.	Atur warna di Panel Teks untuk memakai warna kustom.
+	Shape color	Warna bentuk
+	Sheet {page} of {pages}	Lembar {page} dari {pages}
+	Shift+click picks more shapes for Canvas › Arrange.	Shift+klik memilih bentuk lain untuk Kanvas › Susun.
+	Show it over the whole screen, from this slide	Tampilkan di seluruh layar, mulai dari slide ini
+	Show millimetre paper	Tampilkan kertas milimeter
+	Show the agent's presentation over the whole screen	Tampilkan presentasi agen di seluruh layar
+	Shown in substitute fonts. Click for details.	Ditampilkan dengan font pengganti. Klik untuk rinciannya.
+	Side slope 1 :	Kemiringan sisi 1 :
+	Sign In…	Masuk…
+	Sign Out	Keluar
+	Sign in or add an API key to use the agent.	Masuk atau tambahkan kunci API untuk memakai agen.
+	Sign-in	Status masuk
+	Signed in to Claude Code	Sudah masuk ke Claude Code
+	Size · {n} pt	Ukuran · {n} pt
+	Slide Show	Peragaan Slide
+	Slide {n} of {count}	Slide {n} dari {count}
+	Snap	Lekat
+	Snap Every	Lekat Setiap
+	Snap every	Lekat setiap
+	Snap to the points	Lekat ke titik
+	Snip Diagonal Corner Rectangle	Persegi Panjang Sudut Diagonal Terpotong
+	Snip Same Side Corner Rectangle	Persegi Panjang Sudut Sesisi Terpotong
+	Snip Single Corner Rectangle	Persegi Panjang Satu Sudut Terpotong
+	Snip and Round Single Corner Rectangle	Persegi Panjang Satu Sudut Terpotong dan Bulat
+	Solid line	Garis utuh
+	Solved in block {n}	Diselesaikan di blok {n}
+	Sound source	Sumber suara
+	Space before {before} pt, after {after} pt	Jarak sebelum {before} pt, sesudah {after} pt
+	Space used	Ruang terpakai
+	Spacing and Position are in points, as in Word. The preview marks the baseline the text sits on.	Jarak dan Posisi dalam poin, seperti di Word. Pratinjau menandai garis dasar tempat teks berdiri.
+	Spanish (Latin America)	Spanyol (Amerika Latin)
+	Spanish (Uruguay)	Spanyol (Uruguay)
+	Special:	Khusus:
+	Spelling and grammar are checked in {language}.	Ejaan dan tata bahasa diperiksa dalam {language}.
+	Split Lines into Paragraphs	Pecah Baris menjadi Paragraf
+	Stars	Bintang
+	Starting the engine…	Memulai mesin…
+	Starting…	Memulai…
+	Status bar count:	Hitungan bilah status:
+	Step	Langkah
+	Stop Recording	Hentikan Rekaman
+	Stop and Close	Hentikan dan Tutup
+	Stop the work under way before choosing another recording.	Hentikan pekerjaan yang sedang berlangsung sebelum memilih rekaman lain.
+	Stored Data	Data Tersimpan
+	Strict Export Report	Laporan Ekspor Ketat
+	Style Color	Warna Gaya
+	Style based on	Gaya berdasarkan
+	Style type:	Jenis gaya:
+	Styles Pane Position	Posisi Panel Gaya
+	Stylistic sets:	Set gaya huruf:
+	Suggestions	Saran
+	Summary with Claude	Ringkasan dengan Claude
+	Summing Junction	Simpul Penjumlahan
+	Superscript and Subscript, and Small caps and All caps, turn each other off, as in Word.	Superskrip dan Subskrip, serta Kapital kecil dan Kapital semua, saling mematikan, seperti di Word.
+	Switch\nWindows	Pindah\nJendela
+	Switch Windows	Pindah Jendela
+	Synchronous Scrolling	Gulir Serempak
+	System font	Font sistem
+	Tab stop position	Posisi tab
+	Take this file off the request	Keluarkan berkas ini dari permintaan
+	Talk	Bicara
+	Tell Warkah's developer about an inappropriate answer. Opens Warkah's discussions in your browser, which everyone can read; nothing of the conversation is sent.	Beri tahu pengembang Warkah tentang jawaban yang tidak pantas. Membuka diskusi Warkah di browser Anda, yang dapat dibaca semua orang; tidak ada isi percakapan yang dikirim.
+	Text Size	Ukuran Teks
+	Text fill	Isian teks
+	Text outline	Garis luar teks
+	Text properties only: Word's number, date and yes-no types aren't offered.	Hanya properti teks: jenis angka, tanggal, dan ya-tidak milik Word tidak ditawarkan.
+	Text wrapping	Pembungkusan teks
+	That does not look like an API key: it is one word, without spaces.	Itu tidak tampak seperti kunci API: kunci berupa satu kata, tanpa spasi.
+	That file is already in a cover folder.	Berkas itu sudah ada di folder sampul.
+	That is not a file.	Itu bukan berkas.
+	That is not an audio file Warkah reads: WAV, MP3, M4A, AAC, FLAC or OGG, or the sound of an MP4 or MOV film.	Itu bukan berkas audio yang dibaca Warkah: WAV, MP3, M4A, AAC, FLAC, atau OGG, atau suara dari film MP4 atau MOV.
+	That is not an audio file Warkah reads: choose a WAV, MP3, M4A, FLAC or OGG recording.	Itu bukan berkas audio yang dibaca Warkah: pilih rekaman WAV, MP3, M4A, FLAC, atau OGG.
+	That recording is no longer in the folder.	Rekaman itu sudah tidak ada di folder.
+	The agent wants to:	Agen ingin:
+	The date and time, when left empty	Tanggal dan waktu, jika dikosongkan
+	The dialog may be closed. The work goes on and can be opened again from the ribbon.	Dialog boleh ditutup. Pekerjaan berlanjut dan dapat dibuka lagi dari pita.
+	The document or selection changed. Check again to continue.	Dokumen atau pilihan berubah. Periksa lagi untuk melanjutkan.
+	The download uses your internet quota. Once installed, Notulen Offline works without internet. The engine can be removed at any time under Engine and Model.	Unduhan memakai kuota internet Anda. Setelah terpasang, Notulen Offline bekerja tanpa internet. Mesin dapat dihapus kapan saja di Mesin dan Model.
+	The draft is in the document. Check it against the recording before it is used.	Draf sudah ada di dokumen. Cocokkan dengan rekaman sebelum dipakai.
+	The engine and its model were removed from this computer.	Mesin dan modelnya telah dihapus dari komputer ini.
+	The engine and the model are the versions this Warkah was tested with. They are never updated on their own: a newer Warkah may bring newer ones, and Update fetches them.	Mesin dan model adalah versi yang diuji bersama Warkah ini. Keduanya tidak pernah diperbarui sendiri: Warkah yang lebih baru mungkin membawa versi lebih baru, dan Perbarui mengambilnya.
+	The engine and the model were installed and checked.	Mesin dan model telah dipasang dan diperiksa.
+	The engine is not installed yet. Open Notulen Offline to install it.	Mesin belum terpasang. Buka Notulen Offline untuk memasangnya.
+	The font of the ribbon, menus and dialogs. The system font is the one Windows, macOS or Linux uses for other apps (Segoe UI on Windows, as in Word). Documents keep their own fonts.	Font untuk pita, menu, dan dialog. Font sistem adalah yang dipakai Windows, macOS, atau Linux untuk aplikasi lain (Segoe UI di Windows, seperti di Word). Dokumen tetap memakai fontnya sendiri.
+	The key is kept on this computer, in a file only you can read, and given to Claude Code when a request is sent. Requests are billed to its account, by use.	Kunci disimpan di komputer ini, dalam berkas yang hanya dapat Anda baca, dan diberikan ke Claude Code saat permintaan dikirim. Permintaan ditagihkan ke akunnya, sesuai pemakaian.
+	The language spoken in the recording.	Bahasa yang diucapkan dalam rekaman.
+	The last page prints first, so a printer that stacks pages face up leaves the first page on top	Halaman terakhir dicetak lebih dulu, sehingga printer yang menumpuk halaman menghadap ke atas menyisakan halaman pertama di atas
+	The microphone gave no sound, so nothing was saved. Check that it is connected, and that Windows lets desktop apps use it (Settings › Privacy & security › Microphone).	Mikrofon tidak memberi suara, jadi tidak ada yang disimpan. Periksa apakah mikrofon tersambung, dan apakah Windows mengizinkan aplikasi desktop memakainya (Settings › Privacy & security › Microphone).
+	The model that answers the next request. Default is the one Claude Code is set to.	Model yang menjawab permintaan berikutnya. Bawaan adalah yang diatur di Claude Code.
+	The model wrote nothing that could be used as notes. Check the transcript, then try again.	Model tidak menulis apa pun yang dapat dipakai sebagai catatan. Periksa transkrip, lalu coba lagi.
+	The number must be a divisor of {max}.	Angka harus merupakan pembagi {max}.
+	The paper and the snap points show on screen only: printed, exported or opened in Word, the canvas shows just the drawing.	Kertas dan titik lekat hanya tampil di layar: saat dicetak, diekspor, atau dibuka di Word, kanvas hanya menampilkan gambarnya.
+	The region's	Milik wilayah
+	The same questions with other numbers the inputs allow, and one answer key, as a new document.	Soal yang sama dengan angka lain yang diizinkan masukan, dan satu kunci jawaban, sebagai dokumen baru.
+	The speech model. Heavy hears a meeting room best and takes longest; Light is quick and misses more.	Model ucapan. Heavy mendengar ruang rapat paling baik dan paling lama; Light cepat dan lebih banyak yang terlewat.
+	The spelling and hyphenation data Warkah uses, and their licences.	Data ejaan dan pemenggalan kata yang dipakai Warkah, beserta lisensinya.
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Kamus ejaan untuk {language} tidak dapat dibaca, jadi tidak diperiksa. Berkas: {file}. Alasan: {reason}
+	The style has no tab stops: text goes to the default stops.	Gaya ini tidak punya tab: teks menuju tab bawaan.
+	The style is list level:	Gaya ini adalah tingkat daftar:
+	The text at the insertion point is marked Do not check spelling or grammar.	Teks di titik sisip ditandai Jangan periksa ejaan atau tata bahasa.
+	The transcription stopped before it finished.	Transkripsi berhenti sebelum selesai.
+	The unit the formula works out	Satuan yang dihitung rumus
+	The {model} model ({size}) is not on this computer yet. It is downloaded once, from huggingface.co/{repository}.	Model {model} ({size}) belum ada di komputer ini. Diunduh sekali, dari huggingface.co/{repository}.
+	There are no macros yet. Record one to add it here.	Belum ada makro. Rekam satu untuk menambahkannya di sini.
+	There is no cover folder to import into.	Tidak ada folder sampul untuk tujuan impor.
+	There is no transcript yet.	Belum ada transkrip.
+	These numbers pass every check.	Angka-angka ini lolos semua pemeriksaan.
+	This Warkah was tested with a newer model than the one on this device. Update fetches it.	Warkah ini diuji dengan model yang lebih baru daripada yang ada di perangkat ini. Perbarui mengambilnya.
+	This cannot be undone. Your original file stays unchanged.	Ini tidak dapat diurungkan. Berkas asli Anda tidak berubah.
+	This document has no canvases yet. Insert › Canvas adds one.	Dokumen ini belum punya kanvas. Sisipkan › Kanvas menambahkannya.
+	This document has no cover page.	Dokumen ini tidak punya halaman sampul.
+	This document has no custom properties.	Dokumen ini tidak punya properti kustom.
+	This document has no formulas yet. Insert › Formula adds one.	Dokumen ini belum punya rumus. Sisipkan › Rumus menambahkannya.
+	This document has no inputs. An input is a formula variable its author marked to be filled in here.	Dokumen ini tidak punya masukan. Masukan adalah variabel rumus yang ditandai penulisnya untuk diisi di sini.
+	This report covers	Laporan ini mencakup
+	Thousands	Ribuan
+	Time it takes	Waktu yang diperlukan
+	Time the download takes	Waktu yang diperlukan unduhan
+	To:	Sampai:
+	Tokens used: {total} (input {input}, output {output})	Token terpakai: {total} (masukan {input}, keluaran {output})
+	Too many cover templates of that name.	Terlalu banyak templat sampul dengan nama itu.
+	Top of the Document	Awal Dokumen
+	Transcribe	Transkripsikan
+	Transcribe Audio	Transkripsi Audio
+	Transcribing part {now} of {total}	Mentranskripsi bagian {now} dari {total}
+	Transcribing: {done}	Mentranskripsi: {done}
+	Transcribing: {done} of {total}	Mentranskripsi: {done} dari {total}
+	Transcript	Transkrip
+	Transcript saved as {path}	Transkrip disimpan sebagai {path}
+	Transcription finished · {count} of {total} parts	Transkripsi selesai · {count} dari {total} bagian
+	Trapezoid	Trapesium
+	Trigonometry	Trigonometri
+	Turquoise	Pirus
+	Type a size in any unit, such as 3 cm or 300 px.	Ketik ukuran dalam satuan apa pun, misalnya 3 cm atau 300 px.
+	Type or paste a folder's full address to keep recordings elsewhere; leave it empty for the usual folder. A folder that OneDrive or another service synchronises sends the recordings there.	Ketik atau tempel alamat lengkap folder untuk menyimpan rekaman di tempat lain; kosongkan untuk folder biasa. Folder yang disinkronkan OneDrive atau layanan lain akan mengirim rekaman ke sana.
+	Underline Color	Warna Garis Bawah
+	Underline style:	Gaya garis bawah:
+	Units:	Satuan:
+	Unpacking…	Membongkar…
+	Up Arrow	Panah Atas
+	Up Ribbon	Pita Atas
+	Up-Down Arrow	Panah Atas-Bawah
+	Update	Perbarui
+	Update check is not supported in the web browser.	Pemeriksaan pembaruan tidak didukung di browser web.
+	Use	Pakai
+	Use Folder	Pakai Folder
+	Use contextual alternates	Gunakan alternatif kontekstual
+	Used above its definition	Dipakai di atas definisinya
+	Using the account set in your environment	Memakai akun yang diatur di lingkungan Anda
+	Using your API key	Memakai kunci API Anda
+	Value:	Nilai:
+	Variable	Variabel
+	Variable or number	Variabel atau angka
+	Vertical position	Posisi vertikal
+	Vertical position relative to	Posisi vertikal relatif terhadap
+	Video\nTutorial	Tutorial\nVideo
+	View Side by Side	Lihat Berdampingan
+	View and edit the document's custom properties.	Lihat dan sunting properti kustom dokumen.
+	Wait for installing to finish, or stop it, first.	Tunggu pemasangan selesai, atau hentikan, dulu.
+	Wait for the work under way to finish first.	Tunggu pekerjaan yang sedang berlangsung selesai dulu.
+	Waiting	Menunggu
+	Waiting for another window's work to finish…	Menunggu pekerjaan jendela lain selesai…
+	Warkah cannot write in {folder} ({why}).	Warkah tidak dapat menulis di {folder} ({why}).
+	Warkah closed unexpectedly while opening {files}. The file may be damaged: open it again only if you trust it. Documents that weren't saved are in File › Recover.	Warkah tertutup tak terduga saat membuka {files}. Berkas mungkin rusak: buka lagi hanya jika Anda memercayainya. Dokumen yang belum disimpan ada di Berkas › Pulihkan.
+	Warkah is a modified version of Warkah, by andriyanto.	Warkah adalah versi modifikasi dari Warkah, oleh andriyanto.
+	Warkah is not an official ArtCraft release and is not endorsed by the ArtCraft team.	Warkah bukan rilis resmi ArtCraft dan tidak didukung oleh tim ArtCraft.
+	Warkah on GitHub: github.com/andriyanto/warkah	Warkah di GitHub: github.com/andriyanto/warkah
+	Water depth:	Kedalaman air:
+	What is said in a recording, written out on this computer. Needs no account, and the recording is not sent anywhere.	Yang diucapkan dalam rekaman, dituliskan di komputer ini. Tidak perlu akun, dan rekaman tidak dikirim ke mana pun.
+	What must hold between the numbers. Packets are only made of numbers that pass.	Yang harus terpenuhi di antara angka-angka. Paket hanya dibuat dari angka yang lolos.
+	What to say when it does not hold	Yang dikatakan jika tidak terpenuhi
+	What you send, and the parts of the document the agent reads, go to Anthropic through Claude Code, under your own account. Changes to the document, and searches of the web, wait here for you to allow them.	Yang Anda kirim, dan bagian dokumen yang dibaca agen, dikirim ke Anthropic lewat Claude Code, dengan akun Anda sendiri. Perubahan pada dokumen, dan pencarian web, menunggu izin Anda di sini.
+	What {name} is	Apa itu {name}
+	Whole numbers only	Hanya bilangan bulat
+	With times	Dengan waktu
+	With your Claude account	Dengan akun Claude Anda
+	Word Document (.docx)	Dokumen Word (.docx)
+	Word document (.docx)	Dokumen Word (.docx)
+	Written by a speech model on this computer. Check names and figures against the recording.	Ditulis oleh model ucapan di komputer ini. Cocokkan nama dan angka dengan rekaman.
+	Written by a speech model on this computer. Check names and the marked figures against the recording.	Ditulis oleh model ucapan di komputer ini. Cocokkan nama dan angka yang ditandai dengan rekaman.
+	Written in the transcript	Tertulis di transkrip
+	Written with	Ditulis dengan
+	Wrong answers (variables)	Jawaban salah (variabel)
+	Wrong answers are variables that hold the result of a mistake. Options left over are filled with numbers around the answer.	Jawaban salah adalah variabel yang memuat hasil dari suatu kekeliruan. Pilihan yang tersisa diisi dengan angka di sekitar jawaban.
+	You	Anda
+	You can also right-click the count in the status bar to change it.	Anda juga dapat mengeklik kanan hitungan di bilah status untuk mengubahnya.
+	You can go on working in Warkah. If the connection drops, the download goes on from where it stopped.	Anda dapat terus bekerja di Warkah. Jika sambungan terputus, unduhan berlanjut dari tempat berhentinya.
+	Your Functions	Fungsi Anda
+	Your selected text	Teks yang Anda pilih
+	Yours	Milik Anda
+	Yours:	Milik Anda:
+	a canvas goes in the body of the document	kanvas ditempatkan di isi dokumen
+	a canvas goes in the text, not in a table	kanvas ditempatkan di teks, bukan di tabel
+	a drawing canvas can't be ungrouped	kanvas gambar tidak dapat dipisah kelompoknya
+	a drawing canvas can't go inside a text box	kanvas gambar tidak dapat ditempatkan di dalam kotak teks
+	a group holding Word ink can't be ungrouped yet	kelompok yang memuat tinta Word belum dapat dipisah
+	a shape inside a drawing canvas is placed by the canvas	bentuk di dalam kanvas gambar ditempatkan oleh kanvasnya
+	about 0.6 times the recording's length	sekitar 0,6 kali panjang rekaman
+	about {minutes} minutes at 20 Mbps	sekitar {minutes} menit pada 20 Mbps
+	about {time} left	sekitar {time} lagi
+	allowed	diizinkan
+	and above	dan lebih
+	by {developer}	oleh {developer}
+	charts and diagrams can't be moved or resized yet	bagan dan diagram belum dapat dipindah atau diubah ukurannya
+	could not be told	tidak dapat dipastikan
+	declined	ditolak
+	drop caps can't go in a table	huruf awal besar tidak dapat ditempatkan di tabel
+	error	galat
+	formulas go in the body of the document	rumus ditempatkan di isi dokumen
+	is whole	bilangan bulat
+	leave the equation first	keluar dari persamaan dulu
+	misheard	salah dengar
+	no equation at the caret	tidak ada persamaan di kursor
+	not a file	bukan berkas
+	not editing an equation	tidak sedang menyunting persamaan
+	not installed	tidak terpasang
+	not on the cover or a blank page	tidak di sampul atau halaman kosong
+	of the periodic supervision.	dari pengawasan berkala.
+	only in Outline view	hanya di tampilan Kerangka
+	only the desktop app has several windows	hanya aplikasi desktop yang punya beberapa jendela
+	pick a section or an open channel in the canvas first	pilih penampang atau saluran terbuka di kanvas dulu
+	pick a shape in the canvas first	pilih bentuk di kanvas dulu
+	pick a shape in the canvas first (Shift+click picks more)	pilih bentuk di kanvas dulu (Shift+klik memilih lainnya)
+	select a SmartArt graphic first	pilih grafik SmartArt dulu
+	select a canvas first (Insert › Canvas)	pilih kanvas dulu (Sisipkan › Kanvas)
+	select a chart first	pilih bagan dulu
+	select a connector first	pilih konektor dulu
+	select a drawing canvas first	pilih kanvas gambar dulu
+	select a floating picture or shape first	pilih gambar atau bentuk mengambang dulu
+	select a glued connector, or a shape connectors are glued to	pilih konektor yang menempel, atau bentuk yang ditempeli konektor
+	select a group first	pilih kelompok dulu
+	select a picture first	pilih gambar dulu
+	select a shape first	pilih bentuk dulu
+	select a shape that can hold text first	pilih bentuk yang dapat memuat teks dulu
+	select a shape with a handle to adjust first	pilih bentuk yang punya pegangan penyesuai dulu
+	select a text box first	pilih kotak teks dulu
+	select a text box linked to another first	pilih kotak teks yang tertaut ke kotak lain dulu
+	select three or more pictures or shapes first (Shift+click)	pilih tiga atau lebih gambar atau bentuk dulu (Shift+klik)
+	step {step}	langkah {step}
+	the Clipboard pane is empty	panel Clipboard kosong
+	the Spike is empty	Spike kosong
+	the caret is in an equation: click in the text where the value goes	kursor ada di dalam persamaan: klik di teks tempat nilai akan ditaruh
+	the document has no cover page	dokumen tidak punya halaman sampul
+	the document is protected	dokumen dilindungi
+	the file is larger than 50 MB.	berkas lebih besar dari 50 MB.
+	the first section has no section before it to link to	bagian pertama tidak punya bagian sebelumnya untuk ditautkan
+	there is nothing to undo	tidak ada yang dapat diurungkan
+	this SmartArt was made in another program: Warkah shows it but can't edit it	SmartArt ini dibuat di program lain: Warkah menampilkannya tetapi tidak dapat menyuntingnya
+	this chart was made in another program: Warkah shows it but can't edit it	bagan ini dibuat di program lain: Warkah menampilkannya tetapi tidak dapat menyuntingnya
+	this text box is already linked: break the link first	kotak teks ini sudah tertaut: putuskan tautannya dulu
+	turn on View Side by Side first	aktifkan Lihat Berdampingan dulu
+	turned into WAV on its own	diubah menjadi WAV secara otomatis
+	waiting	menunggu
+	whole number	bilangan bulat
+	{chars} characters	{chars} karakter
+	{chars} characters (no spaces)	{chars} karakter (tanpa spasi)
+	{done} of {total}	{done} dari {total}
+	{field}, record {n}	{field}, rekaman {n}
+	{font} is not installed: shown as {shown}, saved as {font}.	{font} tidak terpasang: ditampilkan sebagai {shown}, disimpan sebagai {font}.
+	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} tidak terpasang di komputer ini, jadi teksnya ditampilkan dengan {shown}. Pemisah baris dan jumlah halaman dapat berbeda dari tempat dokumen dibuat. Jika Anda punya berkas fontnya, tambahkan dengan Tambah Font… di akhir daftar ini.
+	{hours} h {minutes} min	{hours} j {minutes} mnt
+	{language} (dictionary unreadable)	{language} (kamus tidak terbaca)
+	{language} proofing isn't installed.	Pemeriksaan {language} tidak terpasang.
+	{language}: Warkah doesn't check spelling or grammar in this language yet.	{language}: Warkah belum memeriksa ejaan atau tata bahasa dalam bahasa ini.
+	{language}: {file} (unreadable: {reason})	{language}: {file} (tidak terbaca: {reason})
+	{length} of audio, {n} lines	Audio {length}, {n} baris
+	{max} or less	{max} atau kurang
+	{minutes} min	{minutes} mnt
+	{min} or more	{min} atau lebih
+	{min} to {max}	{min} sampai {max}
+	{seconds} s	{seconds} dtk
+	{selected} of {chars} characters	{selected} dari {chars} karakter
+	{selected} of {chars} characters (no spaces)	{selected} dari {chars} karakter (tanpa spasi)
+	{size}, enough	{size}, cukup
+	{size}, not enough	{size}, tidak cukup
+	{time} so far	{time} sejauh ini
+	{path} already exists. Save under another name.	{path} sudah ada. Simpan dengan nama lain.
+	{path} is not a file.	{path} bukan berkas.
