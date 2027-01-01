@@ -3470,3 +3470,61 @@ template	Letter	Surat
 	{time} so far	{time} sejauh ini
 	{path} already exists. Save under another name.	{path} sudah ada. Simpan dengan nama lain.
 	{path} is not a file.	{path} bukan berkas.
+
+# Compress Pictures and the Picture Format menus (Warkah).
+	Compress	Kompres
+	Apply to	Terapkan pada
+	Selected picture only	Gambar terpilih saja
+	All pictures in this document ({count})	Semua gambar di dokumen ini ({count})
+	Keep as it is	Biarkan apa adanya
+	pixels are not changed	piksel tidak diubah
+	Print, 220 ppi	Cetak, 220 ppi
+	sharp on paper and on most screens	tajam di kertas dan di kebanyakan layar
+	Screen, 150 ppi	Layar, 150 ppi
+	good for reading on a screen	baik untuk dibaca di layar
+	E-mail, 96 ppi	Email, 96 ppi
+	smallest file, soft when printed	berkas terkecil, kurang tajam saat dicetak
+	A picture already below the chosen resolution is left alone; nothing is ever enlarged.	Gambar yang sudah di bawah resolusi pilihan dibiarkan; tidak ada gambar yang diperbesar.
+	Delete cropped areas of pictures	Hapus bagian gambar yang terkrop
+	Discard original pictures	Buang gambar asli
+	Reset Picture will no longer go back to the picture as it was before corrections. Use this before sharing a file, so nobody can recover what a correction covered.	Atur Ulang Gambar tidak lagi dapat kembali ke gambar sebelum dikoreksi. Gunakan ini sebelum membagikan berkas, agar tidak ada yang dapat memulihkan apa yang ditutupi oleh koreksi.
+	Pictures now	Gambar sekarang
+	After, about	Sesudahnya, sekitar
+	No smaller	Tidak mengecil
+	{percent}% smaller	{percent}% lebih kecil
+	Resampled to {ppi} ppi	Diturunkan ke {ppi} ppi
+	Already small enough	Sudah cukup kecil
+	Cropped areas deleted	Bagian terkrop dihapus
+	Originals discarded	Gambar asli dibuang
+	An estimate. Undo brings every picture back until the document is closed.	Perkiraan. Urungkan mengembalikan semua gambar selama dokumen belum ditutup.
+	original discarded	gambar asli dibuang
+	Left as it is	Dibiarkan apa adanya
+	Pictures in this document, largest first	Gambar di dokumen ini, terbesar lebih dulu
+	{count} pictures · {size}	{count} gambar · {size}
+	{ppi} ppi	{ppi} ppi
+	{size} KB	{size} KB
+	{size} MB	{size} MB
+	{width} × {height}	{width} × {height}
+	{width} × {height} cm	{width} × {height} cm
+	"Now" is the picture's pixels over the size it is shown at. A photograph shown 16 cm wide often has far more pixels than any screen or printer can use.	"Sekarang" adalah piksel gambar dibagi ukuran tampilnya. Foto yang ditampilkan selebar 16 cm sering memiliki jauh lebih banyak piksel daripada yang dapat dipakai layar atau pencetak mana pun.
+	Shown at	Ditampilkan pada
+	Now	Sekarang
+	With these settings	Dengan pengaturan ini
+	Pictures compressed: {before} to {after}	Gambar dikompres: {before} menjadi {after}
+	Brightness, contrast and sharpness	Kecerahan, kontras, dan ketajaman
+	Saturation and recolor	Saturasi dan pewarnaan ulang
+	Picture transparency	Transparansi gambar
+	Frames and effects	Bingkai dan efek
+	Picture border	Batas gambar
+	Brighter +20%	Lebih Cerah +20%
+	More Contrast +20%	Kontras Lebih +20%
+	Gray 0%	Abu-abu 0%
+	Muted 50%	Redup 50%
+	Full Saturation 100%	Saturasi Penuh 100%
+	Vivid 200%	Cerah Tajam 200%
+	Sepia	Sepia
+	Simple Frame	Bingkai Sederhana
+	Thick Frame	Bingkai Tebal
+	Rounded	Sudut Membulat
+	Soft Edge	Tepi Lembut
+	Thin	Tipis
