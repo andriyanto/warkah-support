@@ -3528,3 +3528,8 @@ template	Letter	Surat
 	Rounded	Sudut Membulat
 	Soft Edge	Tepi Lembut
 	Thin	Tipis
+
+# The Bullet Library and Define New Bullet (Warkah).
+	Define New Bullet…	Tentukan Poin Baru…
+	Type or paste the character to use as the bullet.	Ketik atau tempel karakter yang dipakai sebagai poin.
+	Bullet character	Karakter poin
