@@ -3533,3 +3533,10 @@ template	Letter	Surat
 	Define New Bullet…	Tentukan Poin Baru…
 	Type or paste the character to use as the bullet.	Ketik atau tempel karakter yang dipakai sebagai poin.
 	Bullet character	Karakter poin
+# The Size dialog's pages (Warkah).
+	Height, width, rotation and scale	Tinggi, lebar, rotasi, dan skala
+	What is cut off each side of the picture	Bagian yang dipangkas dari tiap sisi gambar
+	A description for people who cannot see the picture	Deskripsi bagi orang yang tidak dapat melihat gambar
+	Back to the picture's original size	Kembali ke ukuran asli gambar
+	A percentage of the picture's own width or height. The picture keeps its size on the page; to crop by hand, use Crop on the ribbon and drag the handles.	Persentase dari lebar atau tinggi gambar itu sendiri. Ukuran gambar di halaman tetap; untuk memangkas dengan tangan, pakai Krop di pita lalu seret pegangannya.
+	One or two sentences that say what the picture shows. A screen reader reads it aloud, and it is saved with the document.	Satu atau dua kalimat yang menjelaskan isi gambar. Pembaca layar membacakannya, dan teks ini disimpan bersama dokumen.
